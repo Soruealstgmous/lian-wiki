@@ -1,0 +1,550 @@
+[
+  {
+    "id": "lian:crop_cabbage",
+    "name": "卷心菜",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "卷心菜种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_corn",
+    "name": "玉米",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "玉米种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_crimson_bracket_fungus",
+    "name": "绯红栓菌",
+    "category": "菌类",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "绯红栓菌种子",
+    "sell_price": 25,
+    "description": "需种植于下界环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_cucumber",
+    "name": "黄瓜",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "黄瓜种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_eggplant",
+    "name": "茄子",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "茄子种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_green_bean",
+    "name": "四季豆",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "四季豆种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_leek",
+    "name": "韭葱",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "韭葱种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_lettuce",
+    "name": "生菜",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "生菜种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_onion",
+    "name": "洋葱",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "洋葱种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_pepper",
+    "name": "辣椒",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "辣椒种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_pineapple",
+    "name": "菠萝",
+    "category": "水果",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "菠萝种子",
+    "sell_price": 20,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_pitaya",
+    "name": "火龙果",
+    "category": "水果",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "火龙果种子",
+    "sell_price": 20,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_redpacket",
+    "name": "红包",
+    "category": "特殊",
+    "seasons": [
+      "冬"
+    ],
+    "seed_name": "摇钱树种子",
+    "sell_price": 50,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_sweet_potato",
+    "name": "红薯",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "红薯种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_tomato",
+    "name": "番茄",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "番茄种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_virelia",
+    "name": "堇幽果",
+    "category": "特殊",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "堇幽果种子",
+    "sell_price": 20,
+    "description": "需种植于末地环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_virelo",
+    "name": "幽碧兰",
+    "category": "特殊",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "幽碧兰种子",
+    "sell_price": 20,
+    "description": "需种植于末地环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_warped_glow_fungus",
+    "name": "诡异发光菌",
+    "category": "菌类",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "诡异发光菌种子",
+    "sell_price": 25,
+    "description": "需种植于下界环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_golden_tomato",
+    "name": "黄金番茄",
+    "category": "特殊",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "番茄种子",
+    "sell_price": 120,
+    "description": "小概率出现的特殊作物"
+  },
+  {
+    "id": "lian:crop_giant_tomato",
+    "name": "大番茄",
+    "category": "特殊",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "番茄种子",
+    "sell_price": 80,
+    "description": "小概率出现的特殊作物"
+  },
+  {
+    "id": "lian:crop_gigantic_pineapple",
+    "name": "巨型菠萝",
+    "category": "特殊",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "seed_name": "菠萝种子",
+    "sell_price": 150,
+    "description": "小概率出现的巨型作物"
+  },
+  {
+    "id": "lian:crop_radish",
+    "name": "萝卜",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "seed_name": "萝卜种子",
+    "sell_price": 14,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_spinach",
+    "name": "菠菜",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "冬"
+    ],
+    "seed_name": "菠菜种子",
+    "sell_price": 12,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_celery",
+    "name": "芹菜",
+    "category": "蔬菜",
+    "seasons": [
+      "秋",
+      "冬"
+    ],
+    "seed_name": "芹菜种子",
+    "sell_price": 14,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_zucchini",
+    "name": "西葫芦",
+    "category": "蔬菜",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "西葫芦种子",
+    "sell_price": 16,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_yam",
+    "name": "山药",
+    "category": "蔬菜",
+    "seasons": [
+      "秋"
+    ],
+    "seed_name": "山药种子",
+    "sell_price": 20,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_water_chestnut",
+    "name": "荸荠",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏"
+    ],
+    "seed_name": "荸荠种子",
+    "sell_price": 18,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_snow_lotus",
+    "name": "雪莲",
+    "category": "蔬菜",
+    "seasons": [
+      "冬"
+    ],
+    "seed_name": "雪莲种子",
+    "sell_price": 45,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_jasmine",
+    "name": "茉莉",
+    "category": "蔬菜",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "茉莉种子",
+    "sell_price": 30,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_garlic",
+    "name": "大蒜",
+    "category": "蔬菜",
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "seed_name": "大蒜种子",
+    "sell_price": 16,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_strawberry",
+    "name": "草莓",
+    "category": "蔬菜",
+    "seasons": [
+      "春",
+      "夏"
+    ],
+    "seed_name": "草莓种子",
+    "sell_price": 20,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_bamboo_shoot",
+    "name": "春笋",
+    "category": "蔬菜",
+    "seasons": [
+      "春"
+    ],
+    "seed_name": "春笋种子",
+    "sell_price": 18,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_watermelon",
+    "name": "西瓜",
+    "category": "水果",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "西瓜种子",
+    "sell_price": 35,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_grape",
+    "name": "葡萄",
+    "category": "水果",
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "seed_name": "葡萄种子",
+    "sell_price": 40,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_ginseng",
+    "name": "人参",
+    "category": "蔬菜",
+    "seasons": [
+      "秋",
+      "冬"
+    ],
+    "seed_name": "人参种子",
+    "sell_price": 190,
+    "description": "可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_soul_pepper",
+    "name": "魂焰椒",
+    "category": "蔬菜",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "魂焰椒种子",
+    "sell_price": 36,
+    "description": "需种植于下界环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_star_fruit",
+    "name": "星芒果",
+    "category": "水果",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "星芒果种子",
+    "sell_price": 55,
+    "description": "需种植于末地环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_void_lotus",
+    "name": "虚空莲",
+    "category": "水果",
+    "seasons": [
+      "四季"
+    ],
+    "seed_name": "虚空莲种子",
+    "sell_price": 130,
+    "description": "需种植于末地环境；可用于烹饪、酿酒或出售"
+  },
+  {
+    "id": "lian:crop_osmanthus",
+    "name": "金桂",
+    "category": "特殊",
+    "seasons": [
+      "秋"
+    ],
+    "seed_name": "金桂种子",
+    "sell_price": 28,
+    "description": "银杏平原秋日里细细碎碎的金色小花，香气甜润"
+  },
+  {
+    "id": "lian:crop_chestnut",
+    "name": "板栗",
+    "category": "特殊",
+    "seasons": [
+      "秋"
+    ],
+    "seed_name": "板栗种子",
+    "sell_price": 24,
+    "description": "红枫谷的油亮栗子，炒熟后粉糯回甜"
+  },
+  {
+    "id": "lian:crop_waxberry",
+    "name": "杨梅",
+    "category": "特殊",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "杨梅种子",
+    "sell_price": 20,
+    "description": "茶山初夏的红果子，酸里带着清甜，泡酒最宜"
+  },
+  {
+    "id": "lian:crop_pine_nut",
+    "name": "松子",
+    "category": "特殊",
+    "seasons": [
+      "冬"
+    ],
+    "seed_name": "雪松籽",
+    "sell_price": 36,
+    "description": "霜林雪松球果里剥出的松子，带着清冽松香"
+  },
+  {
+    "id": "lian:crop_water_bamboo",
+    "name": "茭白",
+    "category": "特殊",
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "seed_name": "茭白种",
+    "sell_price": 18,
+    "description": "莲泽水边白嫩清甜的茭白，清炒最见本味"
+  },
+  {
+    "id": "lian:crop_cactus_fruit",
+    "name": "仙人掌果",
+    "category": "特殊",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "仙人掌籽",
+    "sell_price": 26,
+    "description": "赤岩峡谷里耐旱结果的仙人掌果实，清甜多汁"
+  },
+  {
+    "id": "lian:crop_rosemary",
+    "name": "迷迭香",
+    "category": "特殊",
+    "seasons": [
+      "夏"
+    ],
+    "seed_name": "迷迭香种子",
+    "sell_price": 22,
+    "description": "薰衣草荒原上常青的香草，煎鱼烤肉时放一枝最提味"
+  },
+  {
+    "id": "lian:crop_highland_barley",
+    "name": "青稞",
+    "category": "特殊",
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "seed_name": "青稞种子",
+    "sell_price": 14,
+    "description": "云岚高原上的耐寒谷物，磨粉做饼、酿酒都香"
+  }
+]

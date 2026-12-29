@@ -1,0 +1,3576 @@
+[
+  {
+    "id": "kaleidoscopecookery:apple_platter",
+    "name": "苹果拼盘",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "苹果",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:baozi_plate",
+    "name": "一盘包子",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "包子",
+        "count": 5
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:berry_platter",
+    "name": "浆果拼盘",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "堇幽果",
+        "count": 4
+      },
+      {
+        "name": "诡异发光菌",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:blaze_lamb_chop",
+    "name": "烈焰羊排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "烈焰粉",
+        "count": 3
+      },
+      {
+        "name": "羊肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 140,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:braised_fish",
+    "name": "红烧鱼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鲤鱼",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 275,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:braised_pork_ribs",
+    "name": "红烧排骨",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "骨头",
+        "count": 4
+      },
+      {
+        "name": "猪排",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 150,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:brown_mushroom_pot_soup",
+    "name": "棕蘑菇瓦罐汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "棕色蘑菇",
+        "count": 6
+      }
+    ],
+    "carrier": "花盆",
+    "sell_price": 50,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:buddha_jumps_over_the_wall",
+    "name": "佛跳墙",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生菜",
+        "count": 4
+      },
+      {
+        "name": "卷心菜",
+        "count": 2
+      },
+      {
+        "name": "玉米",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "花盆",
+    "sell_price": 155,
+    "hunger": 7,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:candied_potato",
+    "name": "拔丝土豆",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 4
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 115,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:cold_cut_ham_slices",
+    "name": "冷切火腿片",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "熟五花肉",
+        "count": 8
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:chorus_fried_egg",
+    "name": "荷包紫颂烧",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "紫颂果",
+        "count": 3
+      },
+      {
+        "name": "鸡蛋",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 55,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:chorus_fruit_platter",
+    "name": "紫颂果拼盘",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "紫颂果",
+        "count": 5
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:cold_roasted_meat",
+    "name": "冷肉炙",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "牛排",
+        "count": 3
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:cold_style_sashimi",
+    "name": "寒带风味刺身",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "雪球",
+        "count": 3
+      },
+      {
+        "name": "刺身",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 2,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:crimson_fungus_pot_soup",
+    "name": "绯红菌瓦罐汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "绯红菌",
+        "count": 6
+      }
+    ],
+    "carrier": "花盆",
+    "sell_price": 50,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:crystal_lamb_chop",
+    "name": "水晶羊排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "紫水晶碎片",
+        "count": 3
+      },
+      {
+        "name": "羊肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 105,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:dark_cuisine",
+    "name": "黑暗料理",
+    "cookware": "汤锅",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": 10,
+    "hunger": 1,
+    "effect": "发光 I（15秒）",
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:desert_style_sashimi",
+    "name": "沙漠风味刺身",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "仙人掌",
+        "count": 2
+      },
+      {
+        "name": "刺身",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:dongpo_pork",
+    "name": "东坡肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "竹子",
+        "count": 2
+      },
+      {
+        "name": "猪排",
+        "count": 6
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 195,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:dough_drop_soup",
+    "name": "疙瘩汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生菜",
+        "count": 4
+      },
+      {
+        "name": "面粉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 80,
+    "hunger": 2,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:end_style_sashimi",
+    "name": "末地风味刺身",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "紫颂果",
+        "count": 3
+      },
+      {
+        "name": "刺身",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:fondant_pie",
+    "name": "翻糖派",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "玉米糖浆",
+        "count": 4
+      },
+      {
+        "name": "南瓜派",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 130,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:fondant_spider_eye",
+    "name": "翻糖蛛眼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "玉米糖浆",
+        "count": 4
+      },
+      {
+        "name": "蜘蛛眼",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 120,
+    "hunger": 2,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:four_joy_meatball_soup",
+    "name": "四喜丸子汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生丸子",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 80,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:fried_caterpillar",
+    "name": "油炸猪儿虫",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "猪儿虫",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 25,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:fried_spring_roll",
+    "name": "炸春卷",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "幻翼膜",
+        "count": 2
+      },
+      {
+        "name": "猪排",
+        "count": 4
+      },
+      {
+        "name": "棕色蘑菇",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 150,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:frost_lamb_chop",
+    "name": "凛冬羊排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "蓝冰",
+        "count": 3
+      },
+      {
+        "name": "羊肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 105,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:golden_salad",
+    "name": "黄金沙拉",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "金苹果",
+        "count": 2
+      },
+      {
+        "name": "金胡萝卜",
+        "count": 2
+      },
+      {
+        "name": "闪烁的西瓜片",
+        "count": 2
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 2,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:nether_style_sashimi",
+    "name": "下界风味刺身",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "绯红菌",
+        "count": 1
+      },
+      {
+        "name": "诡异菌",
+        "count": 1
+      },
+      {
+        "name": "刺身",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:numbing_spicy_chicken",
+    "name": "椒麻鸡",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "鸡肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 105,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:oil_splashed_fish",
+    "name": "油泼鱼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鲤鱼",
+        "count": 6
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 290,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:pan_seared_knight_steak",
+    "name": "香煎骑士牛排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "骨头",
+        "count": 3
+      },
+      {
+        "name": "堇幽果",
+        "count": 3
+      },
+      {
+        "name": "牛肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 175,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "硬菜"
+  },
+  {
+    "id": "kaleidoscopecookery:qingtuan_plate",
+    "name": "一盘青团",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "青团",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:red_mushroom_pot_soup",
+    "name": "红蘑菇瓦罐汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "红色蘑菇",
+        "count": 6
+      }
+    ],
+    "carrier": "花盆",
+    "sell_price": 50,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:shengjian_mantou",
+    "name": "水煎包",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "裹馅面食",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:shengjian_mantou_plate",
+    "name": "一盘水煎包",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "水煎包",
+        "count": 5
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:slime_ball_meal",
+    "name": "黏液饭",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "黏液球",
+        "count": 6
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 50,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:spicy_blood_stew",
+    "name": "毛血旺",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "猪排",
+        "count": 4
+      },
+      {
+        "name": "辣椒",
+        "count": 4
+      },
+      {
+        "name": "烈焰粉",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 205,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:spicy_chicken",
+    "name": "辣子鸡",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "count": 4
+      },
+      {
+        "name": "辣椒",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 160,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:spicy_rabbit_head",
+    "name": "麻辣兔头",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "兔肉",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 120,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:stargazy_pie",
+    "name": "仰望星空派",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "南瓜派",
+        "count": 1
+      },
+      {
+        "name": "鲤鱼",
+        "count": 5
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 225,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:sticky_candy_plate",
+    "name": "一盘牛皮糖",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "牛皮糖",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:sticky_rice_cake_plate",
+    "name": "一盘糍粑",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "糍粑",
+        "count": 5
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:stuffed_tiger_skin_pepper",
+    "name": "虎皮青椒酿肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 5
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 330,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:suspicious_stir_fry",
+    "name": "谜之炒菜",
+    "cookware": "汤锅",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": 10,
+    "hunger": 1,
+    "effect": "飘浮 I（10秒）、缓降 I（15秒）",
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:sweet_and_sour_ender_pearls",
+    "name": "珍珠咕噜肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "末影珍珠",
+        "count": 2
+      },
+      {
+        "name": "末影之眼",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:tomato_platter",
+    "name": "番茄拼盘",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "count": 5
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:tundra_style_sashimi",
+    "name": "苔原风味刺身",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "蒲公英",
+        "count": 2
+      },
+      {
+        "name": "刺身",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 45,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:warped_fungus_pot_soup",
+    "name": "诡异菌瓦罐汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "诡异菌",
+        "count": 6
+      }
+    ],
+    "carrier": "花盆",
+    "sell_price": 50,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:watermelon_platter",
+    "name": "西瓜拼盘",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "西瓜片",
+        "count": 3
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:yakitori",
+    "name": "烧鸟串",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "count": 4
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 130,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:zongzi_plate",
+    "name": "一盘粽子",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "熟粽子",
+        "count": 4
+      },
+      {
+        "name": "碗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 35,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:delicious_egg_fried_rice",
+    "name": "美味蛋炒饭",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "count": 2
+      },
+      {
+        "name": "生菜",
+        "count": 2
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 80,
+    "hunger": 12,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:tomato_beef_brisket_soup",
+    "name": "番茄牛腩汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "count": 4
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 290,
+    "hunger": 10,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:dumpling",
+    "name": "饺子",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "裹馅面食",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 25,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_rice",
+    "name": "米饭",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "稻穗",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 12,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:egg_fried_rice",
+    "name": "蛋炒饭",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "count": 2
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 30,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:scramble_egg_with_tomatoes",
+    "name": "番茄炒蛋",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "count": 3
+      },
+      {
+        "name": "鸡蛋",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:braised_beef",
+    "name": "红烧牛肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 150,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:stir_fried_pork_with_peppers",
+    "name": "青椒炒肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 270,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:sweet_and_sour_pork",
+    "name": "糖醋里脊",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "玉米糖浆",
+        "count": 3
+      },
+      {
+        "name": "猪排",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 160,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:fish_flavored_shredded_pork",
+    "name": "鱼香肉丝",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "棕色蘑菇",
+        "count": 2
+      },
+      {
+        "name": "猪排",
+        "count": 2
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 110,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "汤锅菜"
+  },
+  {
+    "id": "kaleidoscopecookery:pork_bone_soup",
+    "name": "大骨汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "骨头",
+        "count": 7
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 55,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:seafood_miso_soup",
+    "name": "海鲜味噌汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "鲤鱼",
+        "count": 2
+      },
+      {
+        "name": "生菜",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 135,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:fearsome_thick_soup",
+    "name": "恐惧浓汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "腐肉",
+        "count": 4
+      },
+      {
+        "name": "幽匿块",
+        "count": 5
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 55,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:lamb_and_radish_soup",
+    "name": "萝卜羊肉汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "count": 3
+      },
+      {
+        "name": "羊肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 105,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:braised_beef_with_potatoes",
+    "name": "土豆炖牛肉",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "牛肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 115,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:wild_mushroom_rabbit_soup",
+    "name": "野菌兔肉汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "棕色蘑菇",
+        "count": 3
+      },
+      {
+        "name": "兔肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:pufferfish_soup",
+    "name": "河豚汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "河豚",
+        "count": 2
+      },
+      {
+        "name": "生菜",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:borscht",
+    "name": "罗宋汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "count": 2
+      },
+      {
+        "name": "番茄",
+        "count": 4
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 130,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:beef_meatball_soup",
+    "name": "牛丸汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生丸子",
+        "count": 2
+      },
+      {
+        "name": "生菜",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 65,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:chicken_and_mushroom_stew",
+    "name": "小鸡炖蘑菇",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "count": 2
+      },
+      {
+        "name": "棕色蘑菇",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "汤羹"
+  },
+  {
+    "id": "kaleidoscopecookery:beef_noodle",
+    "name": "牛肉面",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "count": 4
+      },
+      {
+        "name": "生面条",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 160,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:hui_noodle",
+    "name": "羊肉烩面",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "羊肉",
+        "count": 4
+      },
+      {
+        "name": "生面条",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 130,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:udon_noodle",
+    "name": "乌冬面",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生菜",
+        "count": 2
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      },
+      {
+        "name": "生面条",
+        "count": 3
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 75,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:fried_egg",
+    "name": "煎蛋",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 10,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:donkey_burger",
+    "name": "驴肉火烧",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "生面团",
+        "count": 2
+      },
+      {
+        "name": "生切制小肉",
+        "count": 2
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 115,
+    "hunger": 12,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_donkey_meat",
+    "name": "熟驴肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生驴肉",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 25,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:baozi",
+    "name": "包子",
+    "cookware": "蒸笼",
+    "ingredients": [
+      {
+        "name": "裹馅面食",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 25,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:samsa",
+    "name": "烤包子",
+    "cookware": "沙威玛烤架",
+    "ingredients": [
+      {
+        "name": "裹馅面食",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:meat_pie",
+    "name": "馅饼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "裹馅面食",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 25,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:qingtuan",
+    "name": "青团",
+    "cookware": "蒸笼",
+    "ingredients": [
+      {
+        "name": "黏液球",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:sticky_candy",
+    "name": "牛皮糖",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "皮革",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 4
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 105,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:sticky_rice_cake",
+    "name": "糍粑",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 15,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:zongzi",
+    "name": "熟粽子",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生粽子",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 10,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "面点"
+  },
+  {
+    "id": "kaleidoscopecookery:bamboo_tube_rice",
+    "name": "熟竹筒饭",
+    "cookware": "蒸笼",
+    "ingredients": [
+      {
+        "name": "生竹筒饭",
+        "count": 1
+      }
+    ],
+    "carrier": "竹筒",
+    "sell_price": 35,
+    "hunger": 10,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:scramble_egg_with_tomatoes_rice_bowl",
+    "name": "番茄炒蛋盖饭",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "番茄炒蛋",
+        "count": 1
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:braised_beef_rice_bowl",
+    "name": "红烧牛肉盖饭",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "红烧牛肉",
+        "count": 1
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:stir_fried_pork_with_peppers_rice_bowl",
+    "name": "青椒炒肉盖饭",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "青椒炒肉",
+        "count": 1
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:sweet_and_sour_pork_rice_bowl",
+    "name": "糖醋里脊盖饭",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "糖醋里脊",
+        "count": 1
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:fish_flavored_shredded_pork_rice_bowl",
+    "name": "鱼香肉丝盖饭",
+    "cookware": "工作台",
+    "ingredients": [
+      {
+        "name": "鱼香肉丝",
+        "count": 1
+      },
+      {
+        "name": "米饭",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:laba_congee",
+    "name": "腊八粥",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "小麦种子",
+        "count": 6
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 3
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 120,
+    "hunger": 12,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:hot_dry_noodles",
+    "name": "热干面",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "生面条",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 3
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 75,
+    "hunger": 14,
+    "effect": null,
+    "description": null,
+    "category": "主食"
+  },
+  {
+    "id": "kaleidoscopecookery:sashimi",
+    "name": "刺身",
+    "cookware": "砧板",
+    "ingredients": [
+      {
+        "name": "热带鱼",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "小吃"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_lamb_chops",
+    "name": "熟羊排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生羊排",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 25,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_cow_offal",
+    "name": "熟牛杂",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生牛杂",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 10,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_pork_belly",
+    "name": "熟五花肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生五花肉",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 10,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_cut_small_meats",
+    "name": "熟切制小肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生切制小肉",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 20,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:cooked_meatball",
+    "name": "熟丸子",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "生丸子",
+        "count": 1
+      }
+    ],
+    "carrier": "空手",
+    "sell_price": 10,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "其他"
+  },
+  {
+    "id": "kaleidoscopecookery:barley_tea",
+    "name": "大麦茶",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "小麦种子",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": 15,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "kaleidoscopecookery:biluochun",
+    "name": "碧螺春",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "鹦鹉螺壳",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "kaleidoscopecookery:oolong",
+    "name": "乌龙茶",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "龙息",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "kaleidoscopecookery:flower_tea",
+    "name": "花茶",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "任意花朵（14 种可选）",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "kaleidoscopecookery:tieguanyin",
+    "name": "铁观音",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "铁粒",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "kaleidoscopecookery:sakura_fubuki",
+    "name": "樱吹雪",
+    "cookware": "茶壶",
+    "ingredients": [
+      {
+        "name": "粉红色花簇",
+        "count": 1
+      }
+    ],
+    "carrier": "茶杯",
+    "sell_price": null,
+    "hunger": 1,
+    "effect": null,
+    "description": null,
+    "category": "饮品"
+  },
+  {
+    "id": "lian:yuxiang_eggplant",
+    "name": "鱼香茄子",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "茄子",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 215,
+    "hunger": 4,
+    "effect": null,
+    "description": "用自家种的茄子和辣椒，炒出鱼香味的经典川菜。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:di_san_xian",
+    "name": "地三鲜",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "茄子",
+        "count": 2
+      },
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 95,
+    "hunger": 4,
+    "effect": null,
+    "description": "茄子红薯青椒一锅炒，油亮喷香的下饭神器。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:smashed_cucumber",
+    "name": "凉拌拍黄瓜",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 90,
+    "hunger": 3,
+    "effect": null,
+    "description": "清脆爽口，夏日里最解腻的小凉菜。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:corn_rib_soup",
+    "name": "玉米浓汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 3
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 215,
+    "hunger": 4,
+    "effect": null,
+    "description": "金黄浓稠的玉米甜汤，暖胃又暖心。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:pineapple_pork",
+    "name": "菠萝咕噜肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 295,
+    "hunger": 5,
+    "effect": null,
+    "description": "酸甜菠萝配上外酥里嫩的肉块，一口一个。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:tomato_egg_soup",
+    "name": "番茄蛋汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "count": 3
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 65,
+    "hunger": 3,
+    "effect": null,
+    "description": "最家常的一碗汤，酸甜开胃。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:garlic_green_bean",
+    "name": "干煸四季豆",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "四季豆",
+        "count": 4
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 155,
+    "hunger": 4,
+    "effect": null,
+    "description": "煸到表皮起皱，干香入味。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:sweet_potato_porridge",
+    "name": "红薯甜粥",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "玉米",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 90,
+    "hunger": 3,
+    "effect": null,
+    "description": "软糯香甜，冬夜里来一碗最舒服。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:leek_egg",
+    "name": "韭菜炒蛋",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "韭葱",
+        "count": 3
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 65,
+    "hunger": 3,
+    "effect": null,
+    "description": "翠绿配金黄，快火翻炒的经典家常菜。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:onion_beef",
+    "name": "洋葱炒牛肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 270,
+    "hunger": 4,
+    "effect": null,
+    "description": "洋葱的甜味渗进牛肉里，下饭一绝。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:hand_torn_cabbage",
+    "name": "手撕包菜",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "卷心菜",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 90,
+    "hunger": 3,
+    "effect": null,
+    "description": "大火爆炒，脆嫩带一点焦香。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:onion_egg",
+    "name": "洋葱炒蛋",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "count": 2
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 50,
+    "hunger": 3,
+    "effect": null,
+    "description": "简单快手的家常小炒，葱香配蛋香。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:corn_pancake",
+    "name": "玉米烙",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "鸡蛋",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 80,
+    "hunger": 4,
+    "effect": null,
+    "description": "香甜酥脆的玉米饼，孩子们的最爱。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:eggplant_pot",
+    "name": "茄子煲",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "茄子",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 215,
+    "hunger": 5,
+    "effect": null,
+    "description": "咕嘟咕嘟的砂锅茄子，软糯入味。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:honey_sweet_potato",
+    "name": "蜜汁红薯",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 80,
+    "hunger": 3,
+    "effect": null,
+    "description": "蜂蜜裹着软糯红薯，甜到心里。",
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:mapo_tofu",
+    "name": "麻婆豆腐",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:hot_sour_potato",
+    "name": "酸辣土豆丝",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 63,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:steamed_seabass",
+    "name": "清蒸海鲈",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "河鲈",
+        "count": 2
+      },
+      {
+        "name": "韭葱",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 87,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:braised_carp",
+    "name": "红烧鲤鱼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "鲤鱼",
+        "count": 2
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 95,
+    "hunger": 10,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:corn_pork_soup",
+    "name": "玉米排骨汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 4
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 87,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:tomato_brisket",
+    "name": "番茄牛腩",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 103,
+    "hunger": 11,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:pan_seared_fish",
+    "name": "香煎鱼排",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "金枪鱼",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:green_bean_pork",
+    "name": "豆角炒肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "四季豆",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:crimson_fungus_salad",
+    "name": "凉拌绯耳",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "绯红栓菌",
+        "count": 2
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 55,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:glow_fungus_soup",
+    "name": "幽光菌汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "诡异发光菌",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:honey_potato_balls",
+    "name": "蜜汁薯球",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 71,
+    "hunger": 7,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:garden_vegetable_pot",
+    "name": "田园时蔬煲",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "菠菜",
+        "count": 2
+      },
+      {
+        "name": "番茄",
+        "count": 2
+      },
+      {
+        "name": "四季豆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:fisher_soup",
+    "name": "渔家鱼汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "鲻鱼",
+        "count": 2
+      },
+      {
+        "name": "萝卜",
+        "count": 1
+      },
+      {
+        "name": "韭葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 87,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:spicy_crab_pot",
+    "name": "香辣蟹肉煲",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "珊瑚蟹肉",
+        "count": 3
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 95,
+    "hunger": 10,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:pineapple_fried_rice",
+    "name": "菠萝炒饭",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米",
+        "count": 2
+      },
+      {
+        "name": "鸡蛋",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:leek_fish_cake",
+    "name": "韭香鱼饼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "韭葱",
+        "count": 2
+      },
+      {
+        "name": "芹菜",
+        "count": 1
+      },
+      {
+        "name": "沙丁鱼",
+        "count": 2
+      },
+      {
+        "name": "鸡蛋",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 79,
+    "hunger": 8,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:yam_rib_soup",
+    "name": "山药排骨汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "山药",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "洋葱",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 87,
+    "hunger": 9,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:water_chestnut_cake",
+    "name": "马蹄糕",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "荸荠",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 63,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:zucchini_omelette",
+    "name": "西葫芦炒蛋",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "西葫芦",
+        "count": 2
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 71,
+    "hunger": 7,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:snow_lotus_soup",
+    "name": "雪莲银耳羹",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "雪莲",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 71,
+    "hunger": 7,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:spinach_egg_soup",
+    "name": "菠菜蛋花汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "菠菜",
+        "count": 3
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 70,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:radish_rib_soup",
+    "name": "萝卜排骨汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "萝卜",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 230,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:garlic_steamed_fish",
+    "name": "蒜香蒸鱼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "大蒜",
+        "count": 2
+      },
+      {
+        "name": "鲤鱼",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 155,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:strawberry_pancake",
+    "name": "草莓松饼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "草莓",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "鸡蛋",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 110,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:bamboo_shoot_pork",
+    "name": "春笋炒肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "春笋",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "辣椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 240,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:watermelon_jelly",
+    "name": "西瓜冻",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "西瓜",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 190,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:grape_compote",
+    "name": "葡萄蜜饯",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "葡萄",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "草莓",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 240,
+    "hunger": 3,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:snow_lotus_sweet_soup",
+    "name": "雪莲甜羹",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "雪莲",
+        "count": 1
+      },
+      {
+        "name": "玉米",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 300,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:ginseng_porridge",
+    "name": "人参粥",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "人参",
+        "count": 1
+      },
+      {
+        "name": "玉米",
+        "count": 2
+      },
+      {
+        "name": "红薯",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 330,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:soul_pepper_beef",
+    "name": "魂焰椒炒肉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "魂焰椒",
+        "count": 3
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "大蒜",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 315,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:star_fruit_salad",
+    "name": "星芒果沙拉",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "星芒果",
+        "count": 2
+      },
+      {
+        "name": "生菜",
+        "count": 2
+      },
+      {
+        "name": "草莓",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 210,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:void_lotus_pot",
+    "name": "虚空莲煲",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "虚空莲",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "玉米",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 540,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:steamed_osmanthus_bass",
+    "name": "清蒸金桂鲈",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "金桂鲈",
+        "count": 2
+      },
+      {
+        "name": "韭葱",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 265,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:grilled_thunder_eel",
+    "name": "炙烤雷纹鳗",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "雷纹鳗",
+        "count": 2
+      },
+      {
+        "name": "魂焰椒",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 670,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:pan_seared_aurora_salmon",
+    "name": "香煎极光鲑",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "极光鲑",
+        "count": 2
+      },
+      {
+        "name": "大蒜",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 310,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:crimson_fish_pot",
+    "name": "绯红熔鳞鱼锅",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "绯红熔鳞鱼",
+        "count": 2
+      },
+      {
+        "name": "番茄",
+        "count": 2
+      },
+      {
+        "name": "魂焰椒",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 405,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:glow_shrimp_cake",
+    "name": "荧光虾饼",
+    "cookware": "汤锅",
+    "ingredients": [
+      {
+        "name": "深渊荧光虾",
+        "count": 3
+      },
+      {
+        "name": "韭葱",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 390,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:moon_jelly_soup",
+    "name": "月轮水母羹",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "月轮水母",
+        "count": 1
+      },
+      {
+        "name": "鸡蛋",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 340,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:bamboo_shoot_soup",
+    "name": "春笋鲜汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "春笋",
+        "count": 2
+      },
+      {
+        "name": "珊瑚蟹肉",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 220,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:frostveil_fish_soup",
+    "name": "霜纹鱼汤",
+    "cookware": "高汤锅",
+    "ingredients": [
+      {
+        "name": "霜纹鱼",
+        "count": 2
+      },
+      {
+        "name": "萝卜",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      }
+    ],
+    "carrier": "碗",
+    "sell_price": 305,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:osmanthus_chestnut_soup",
+    "name": "桂花栗子羹",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:pine_nut_corn",
+    "name": "松仁玉米",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:lotus_pond_stirfry",
+    "name": "荷塘小炒",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:barley_cake",
+    "name": "青稞饼",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 5,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:cactus_jelly",
+    "name": "仙人掌果冻",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 4,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  },
+  {
+    "id": "lian:grilled_ash_loach",
+    "name": "炙烤灰烬鳅",
+    "cookware": "未知",
+    "ingredients": [],
+    "carrier": "碗",
+    "sell_price": null,
+    "hunger": 6,
+    "effect": null,
+    "description": null,
+    "category": "特色菜"
+  }
+]

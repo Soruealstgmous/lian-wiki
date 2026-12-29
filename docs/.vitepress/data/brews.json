@@ -1,0 +1,1615 @@
+[
+  {
+    "id": "rice_wine",
+    "name": "米酒",
+    "qualities": [
+      "浑浊米酒",
+      "米酒",
+      "醇香米酒"
+    ],
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 6
+      },
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 2,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 2,
+    "alcohol": 4,
+    "difficulty": 1,
+    "effects": [
+      "速度 I（60秒）",
+      "生命恢复 I（4秒）"
+    ],
+    "description": "清甜柔和，带着淡淡米香",
+    "sell_price": 170
+  },
+  {
+    "id": "osmanthus_wine",
+    "name": "桂花酿",
+    "qualities": [
+      "未开的桂花酿",
+      "桂花酿",
+      "满城桂花酿"
+    ],
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 4
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 4,
+    "alcohol": 8,
+    "difficulty": 2,
+    "effects": [
+      "速度 I（90秒）",
+      "跳跃提升 I（60秒）"
+    ],
+    "description": "金黄的酒液里浮着点点桂花瓣",
+    "sell_price": 235
+  },
+  {
+    "id": "plum_wine",
+    "name": "青梅酒",
+    "qualities": [
+      "青涩青梅酒",
+      "青梅酒",
+      "陈年青梅酒"
+    ],
+    "ingredients": [
+      {
+        "name": "堇幽果",
+        "count": 4
+      },
+      {
+        "name": "幽碧兰",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 6,
+    "alcohol": 10,
+    "difficulty": 3,
+    "effects": [
+      "抗性提升 I（60秒）"
+    ],
+    "description": "酸甜开胃，生津止渴",
+    "sell_price": 265
+  },
+  {
+    "id": "peach_wine",
+    "name": "桃花醉",
+    "qualities": [
+      "淡桃酿",
+      "桃花醉",
+      "十里桃花醉"
+    ],
+    "ingredients": [
+      {
+        "name": "火龙果",
+        "count": 3
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 8,
+    "alcohol": 12,
+    "difficulty": 4,
+    "effects": [
+      "生命恢复 I（6秒）",
+      "伤害吸收 I（60秒）"
+    ],
+    "description": "入口满是桃香，微醺如入桃源",
+    "sell_price": 230
+  },
+  {
+    "id": "nverhong",
+    "name": "女儿红",
+    "qualities": [
+      "未嫁的女儿红",
+      "女儿红",
+      "十八年女儿红"
+    ],
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 8
+      },
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "火龙果",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 2
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 0,
+    "barrel": "深色橡木",
+    "age_years": 12,
+    "alcohol": 14,
+    "difficulty": 5,
+    "effects": [
+      "力量 I（120秒）",
+      "伤害吸收 II（60秒）"
+    ],
+    "description": "深红的酒色，越陈越香",
+    "sell_price": 310
+  },
+  {
+    "id": "shaodaozi",
+    "name": "烧刀子",
+    "qualities": [
+      "呛喉烧刀子",
+      "烧刀子",
+      "烈火烧刀子"
+    ],
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 10
+      },
+      {
+        "name": "辣椒",
+        "count": 4
+      },
+      {
+        "name": "酒曲",
+        "count": 2
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 3,
+    "barrel": "云杉木",
+    "age_years": 2,
+    "alcohol": 22,
+    "difficulty": 6,
+    "effects": [
+      "力量 II（90秒）",
+      "抗性提升 I（30秒）"
+    ],
+    "description": "一口下去喉咙像着了火",
+    "sell_price": 305
+  },
+  {
+    "id": "maple_whisky",
+    "name": "红枫威士忌",
+    "qualities": [
+      "橡木枫息",
+      "红枫威士忌",
+      "陈年红枫威士忌"
+    ],
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 8
+      },
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "幽碧兰",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 2
+      }
+    ],
+    "cook_minutes": 6,
+    "distill_runs": 2,
+    "barrel": "橡木",
+    "age_years": 10,
+    "alcohol": 18,
+    "difficulty": 6,
+    "effects": [
+      "力量 I（150秒）",
+      "急迫 I（120秒）"
+    ],
+    "description": "琥珀色的酒液带着枫木余韵",
+    "sell_price": 310
+  },
+  {
+    "id": "ginkgo_brandy",
+    "name": "银杏白兰地",
+    "qualities": [
+      "银杏新酿",
+      "银杏白兰地",
+      "陈年银杏白兰地"
+    ],
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 5
+      },
+      {
+        "name": "黄金番茄",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "白桦木",
+    "age_years": 8,
+    "alcohol": 16,
+    "difficulty": 5,
+    "effects": [
+      "夜视 I（180秒）",
+      "抗性提升 I（60秒）"
+    ],
+    "description": "金黄的酒液有如深秋的银杏叶",
+    "sell_price": 385
+  },
+  {
+    "id": "lian_mead",
+    "name": "蜜酒",
+    "qualities": [
+      "寡淡蜜酒",
+      "蜜酒",
+      "金色蜜酒"
+    ],
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 3
+      },
+      {
+        "name": "火龙果",
+        "count": 2
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 4,
+    "alcohol": 10,
+    "difficulty": 3,
+    "effects": [
+      "生命恢复 I（8秒）",
+      "伤害吸收 I（80秒）"
+    ],
+    "description": "闪耀着金色光泽的蜜酒",
+    "sell_price": 290
+  },
+  {
+    "id": "berry_cider",
+    "name": "浆果苹果酒",
+    "qualities": [
+      "酸涩苹果酒",
+      "浆果苹果酒",
+      "果园浆果苹果酒"
+    ],
+    "ingredients": [
+      {
+        "name": "堇幽果",
+        "count": 4
+      },
+      {
+        "name": "幽碧兰",
+        "count": 2
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "任意",
+    "age_years": 3,
+    "alcohol": 7,
+    "difficulty": 2,
+    "effects": [
+      "饱和 I（20秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "酸甜清爽的果香",
+    "sell_price": 295
+  },
+  {
+    "id": "sea_gin",
+    "name": "海风青酿",
+    "qualities": [
+      "海藻青酿",
+      "海风青酿",
+      "深青海风青酿"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "count": 3
+      },
+      {
+        "name": "韭葱",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 1
+      },
+      {
+        "name": "深蓝鳞片",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 2,
+    "barrel": "白桦木",
+    "age_years": 1,
+    "alcohol": 15,
+    "difficulty": 5,
+    "effects": [
+      "水下呼吸 I（180秒）",
+      "海豚的恩惠 I（120秒）"
+    ],
+    "description": "带着海风的清冽",
+    "sell_price": 240
+  },
+  {
+    "id": "cocoa_liqueur",
+    "name": "可可利口酒",
+    "qualities": [
+      "苦涩可可酒",
+      "可可利口酒",
+      "丝滑可可利口酒"
+    ],
+    "ingredients": [
+      {
+        "name": "幽碧兰",
+        "count": 3
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 3,
+    "alcohol": 9,
+    "difficulty": 3,
+    "effects": [
+      "夜视 I（120秒）",
+      "生命恢复 I（4秒）"
+    ],
+    "description": "浓郁的可可香气",
+    "sell_price": 230
+  },
+  {
+    "id": "flame_spirit",
+    "name": "烈焰烧",
+    "qualities": [
+      "呛鼻烈焰烧",
+      "烈焰烧",
+      "地狱烈焰烧"
+    ],
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 5
+      },
+      {
+        "name": "绯红栓菌",
+        "count": 3
+      },
+      {
+        "name": "诡异发光菌",
+        "count": 2
+      },
+      {
+        "name": "哥布林的獠牙",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 3,
+    "barrel": "诡异菌",
+    "age_years": 2,
+    "alcohol": 25,
+    "difficulty": 7,
+    "effects": [
+      "抗火 I（180秒）",
+      "力量 I（90秒）"
+    ],
+    "description": "火辣到灵魂出窍",
+    "sell_price": 425
+  },
+  {
+    "id": "chorus_dream",
+    "name": "紫颂梦酿",
+    "qualities": [
+      "迷幻紫颂酿",
+      "紫颂梦酿",
+      "紫颂幻梦境"
+    ],
+    "ingredients": [
+      {
+        "name": "火龙果",
+        "count": 3
+      },
+      {
+        "name": "堇幽果",
+        "count": 3
+      },
+      {
+        "name": "深蓝浮游珠",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "扭曲菌",
+    "age_years": 4,
+    "alcohol": 13,
+    "difficulty": 6,
+    "effects": [
+      "缓降 I（120秒）",
+      "跳跃提升 I（120秒）",
+      "抗性提升 I（60秒）"
+    ],
+    "description": "紫色的酒液泛着微光",
+    "sell_price": 485
+  },
+  {
+    "id": "jasmine_wine",
+    "name": "茉莉花酿",
+    "qualities": [
+      "未开茉莉酿",
+      "茉莉花酿",
+      "上品茉莉酿"
+    ],
+    "ingredients": [
+      {
+        "name": "茉莉",
+        "count": 3
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 3,
+    "alcohol": 5,
+    "difficulty": 1,
+    "effects": [
+      "速度 I（60秒）",
+      "夜视 I（30秒）"
+    ],
+    "description": "花香清浅，入口回甘",
+    "sell_price": 260
+  },
+  {
+    "id": "pear_brandy",
+    "name": "雪梨白兰地",
+    "qualities": [
+      "新蒸梨酒",
+      "雪梨白兰地",
+      "陈年雪梨白兰地"
+    ],
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "count": 4
+      },
+      {
+        "name": "黄金番茄",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "橡木",
+    "age_years": 4,
+    "alcohol": 14,
+    "difficulty": 2,
+    "effects": [
+      "生命恢复 I（5秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "果香浓郁，余味清冽",
+    "sell_price": 270
+  },
+  {
+    "id": "lychee_wine",
+    "name": "荔枝酒",
+    "qualities": [
+      "青涩荔枝酒",
+      "荔枝酒",
+      "上品荔枝酒"
+    ],
+    "ingredients": [
+      {
+        "name": "火龙果",
+        "count": 2
+      },
+      {
+        "name": "堇幽果",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 3,
+    "alcohol": 6,
+    "difficulty": 1,
+    "effects": [
+      "速度 I（80秒）",
+      "跳跃提升 I（40秒）"
+    ],
+    "description": "甜香如夏，清爽不腻",
+    "sell_price": 250
+  },
+  {
+    "id": "rose_wine",
+    "name": "玫瑰露",
+    "qualities": [
+      "淡玫瑰露",
+      "玫瑰露",
+      "上品玫瑰露"
+    ],
+    "ingredients": [
+      {
+        "name": "幽碧兰",
+        "count": 3
+      },
+      {
+        "name": "火龙果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 4,
+    "alcohol": 7,
+    "difficulty": 2,
+    "effects": [
+      "夜视 I（50秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "玫瑰入酒，露水般轻盈",
+    "sell_price": 250
+  },
+  {
+    "id": "ginger_wine",
+    "name": "姜汁暖酒",
+    "qualities": [
+      "淡姜酒",
+      "姜汁暖酒",
+      "老姜暖酒"
+    ],
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "红薯",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 2,
+    "alcohol": 10,
+    "difficulty": 1,
+    "effects": [
+      "抗火 I（30秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "辛辣暖胃，风雪夜里最宜",
+    "sell_price": 260
+  },
+  {
+    "id": "mint_liqueur",
+    "name": "薄荷利口酒",
+    "qualities": [
+      "淡薄荷酒",
+      "薄荷利口酒",
+      "极地薄荷酒"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "count": 2
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 1,
+    "barrel": "白桦木",
+    "age_years": 2,
+    "alcohol": 12,
+    "difficulty": 2,
+    "effects": [
+      "速度 I（90秒）",
+      "水下呼吸 I（30秒）"
+    ],
+    "description": "清凉透亮，咽喉一阵薄荷风",
+    "sell_price": 270
+  },
+  {
+    "id": "walnut_wine",
+    "name": "核桃酿",
+    "qualities": [
+      "初酿核桃酒",
+      "核桃酿",
+      "陈年核桃酿"
+    ],
+    "ingredients": [
+      {
+        "name": "玉米",
+        "count": 4
+      },
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 1,
+    "barrel": "橡木",
+    "age_years": 4,
+    "alcohol": 13,
+    "difficulty": 2,
+    "effects": [
+      "力量 I（30秒）",
+      "生命恢复 I（4秒）"
+    ],
+    "description": "醇厚坚果香，回味悠长",
+    "sell_price": 250
+  },
+  {
+    "id": "berry_mead",
+    "name": "莓果蜂蜜酒",
+    "qualities": [
+      "新酿莓蜜酒",
+      "莓果蜂蜜酒",
+      "上品莓蜜酒"
+    ],
+    "ingredients": [
+      {
+        "name": "堇幽果",
+        "count": 3
+      },
+      {
+        "name": "幽碧兰",
+        "count": 2
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 3,
+    "alcohol": 8,
+    "difficulty": 1,
+    "effects": [
+      "生命恢复 I（6秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "酸甜莓果与蜂蜜交融",
+    "sell_price": 270
+  },
+  {
+    "id": "sea_breeze_wine",
+    "name": "海风清酒",
+    "qualities": [
+      "淡海风酒",
+      "海风清酒",
+      "上品海风清酒"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "count": 2
+      },
+      {
+        "name": "韭葱",
+        "count": 2
+      },
+      {
+        "name": "海盐",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 2,
+    "alcohol": 9,
+    "difficulty": 2,
+    "effects": [
+      "水下呼吸 I（40秒）",
+      "速度 I（70秒）"
+    ],
+    "description": "带着海盐气息的爽口清酒",
+    "sell_price": 260
+  },
+  {
+    "id": "ember_rum",
+    "name": "余烬朗姆",
+    "qualities": [
+      "新酿余烬酒",
+      "余烬朗姆",
+      "烈焰余烬朗姆"
+    ],
+    "ingredients": [
+      {
+        "name": "辣椒",
+        "count": 4
+      },
+      {
+        "name": "绯红栓菌",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "橡木",
+    "age_years": 4,
+    "alcohol": 16,
+    "difficulty": 3,
+    "effects": [
+      "抗火 I（40秒）",
+      "力量 I（25秒）"
+    ],
+    "description": "入口如火，尾韵微甜",
+    "sell_price": 260
+  },
+  {
+    "id": "strawberry_wine",
+    "name": "草莓甜酒",
+    "qualities": [
+      "青涩草莓酒",
+      "草莓甜酒",
+      "蜜渍草莓酒"
+    ],
+    "ingredients": [
+      {
+        "name": "草莓",
+        "count": 4
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 3,
+    "alcohol": 8,
+    "difficulty": 2,
+    "effects": [
+      "速度 I（60秒）",
+      "生命恢复 I（4秒）"
+    ],
+    "description": "酸甜的草莓香在舌尖化开",
+    "sell_price": 235
+  },
+  {
+    "id": "watermelon_brew",
+    "name": "西瓜冰酿",
+    "qualities": [
+      "淡西瓜酿",
+      "西瓜冰酿",
+      "仲夏西瓜酿"
+    ],
+    "ingredients": [
+      {
+        "name": "西瓜",
+        "count": 4
+      },
+      {
+        "name": "草莓",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 2,
+    "distill_runs": 0,
+    "barrel": "樱花木",
+    "age_years": 2,
+    "alcohol": 6,
+    "difficulty": 2,
+    "effects": [
+      "饱和 I（20秒）",
+      "速度 I（60秒）"
+    ],
+    "description": "清爽的西瓜香，一口驱散暑气",
+    "sell_price": 325
+  },
+  {
+    "id": "snow_lotus_liqueur",
+    "name": "雪莲清露",
+    "qualities": [
+      "雪莲初露",
+      "雪莲清露",
+      "冰心雪莲酿"
+    ],
+    "ingredients": [
+      {
+        "name": "雪莲",
+        "count": 1
+      },
+      {
+        "name": "幽碧兰",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "白桦木",
+    "age_years": 4,
+    "alcohol": 12,
+    "difficulty": 4,
+    "effects": [
+      "夜视 I（120秒）",
+      "抗性提升 I（60秒）"
+    ],
+    "description": "清冽如雪水，带着莲花的冷香",
+    "sell_price": 385
+  },
+  {
+    "id": "ginseng_tonic",
+    "name": "人参药酒",
+    "qualities": [
+      "浅参酒",
+      "人参药酒",
+      "老参大补酒"
+    ],
+    "ingredients": [
+      {
+        "name": "人参",
+        "count": 1
+      },
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "玉米",
+        "count": 3
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 6,
+    "alcohol": 15,
+    "difficulty": 4,
+    "effects": [
+      "生命恢复 I（8秒）",
+      "伤害吸收 II（60秒）"
+    ],
+    "description": "琥珀色的药酒，参香醇厚回甘",
+    "sell_price": 400
+  },
+  {
+    "id": "bamboo_green",
+    "name": "竹叶青",
+    "qualities": [
+      "新酿竹叶青",
+      "竹叶青",
+      "陈年竹叶青"
+    ],
+    "ingredients": [
+      {
+        "name": "春笋",
+        "count": 3
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 1,
+    "barrel": "任意",
+    "age_years": 3,
+    "alcohol": 11,
+    "difficulty": 3,
+    "effects": [
+      "速度 I（90秒）",
+      "跳跃提升 I（60秒）"
+    ],
+    "description": "清雅的竹香混着淡淡药草味",
+    "sell_price": 195
+  },
+  {
+    "id": "grape_wine",
+    "name": "紫玉葡萄酒",
+    "qualities": [
+      "新榨葡萄酿",
+      "紫玉葡萄酒",
+      "陈年紫玉葡萄酒"
+    ],
+    "ingredients": [
+      {
+        "name": "葡萄",
+        "count": 5
+      },
+      {
+        "name": "草莓",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "橡木",
+    "age_years": 8,
+    "alcohol": 13,
+    "difficulty": 4,
+    "effects": [
+      "力量 I（90秒）",
+      "伤害吸收 I（60秒）"
+    ],
+    "description": "深紫的酒液里藏着整串葡萄的馥郁",
+    "sell_price": 385
+  },
+  {
+    "id": "soul_pepper_spirit",
+    "name": "魂焰烈酒",
+    "qualities": [
+      "呛魂椒酒",
+      "魂焰烈酒",
+      "地狱魂焰烈酒"
+    ],
+    "ingredients": [
+      {
+        "name": "魂焰椒",
+        "count": 4
+      },
+      {
+        "name": "辣椒",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 2,
+    "barrel": "诡异菌",
+    "age_years": 3,
+    "alcohol": 24,
+    "difficulty": 6,
+    "effects": [
+      "抗火 I（120秒）",
+      "力量 I（90秒）"
+    ],
+    "description": "一口下去，连灵魂都像被火舌舔过",
+    "sell_price": 305
+  },
+  {
+    "id": "star_fruit_wine",
+    "name": "星芒果酒",
+    "qualities": [
+      "微光星芒酒",
+      "星芒果酒",
+      "星河星芒酒"
+    ],
+    "ingredients": [
+      {
+        "name": "星芒果",
+        "count": 3
+      },
+      {
+        "name": "堇幽果",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "扭曲菌",
+    "age_years": 4,
+    "alcohol": 12,
+    "difficulty": 5,
+    "effects": [
+      "夜视 I（180秒）",
+      "缓降 I（90秒）"
+    ],
+    "description": "淡紫的酒液里浮着细碎的星光",
+    "sell_price": 390
+  },
+  {
+    "id": "void_lotus_brew",
+    "name": "虚空莲酿",
+    "qualities": [
+      "幽莲薄酿",
+      "虚空莲酿",
+      "忘忧虚空酿"
+    ],
+    "ingredients": [
+      {
+        "name": "虚空莲",
+        "count": 2
+      },
+      {
+        "name": "幽碧兰",
+        "count": 2
+      },
+      {
+        "name": "火龙果",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "扭曲菌",
+    "age_years": 6,
+    "alcohol": 18,
+    "difficulty": 7,
+    "effects": [
+      "缓降 I（120秒）",
+      "抗性提升 I（60秒）",
+      "夜视 I（120秒）"
+    ],
+    "description": "深邃的紫色酒液，映不出任何倒影",
+    "sell_price": 535
+  },
+  {
+    "id": "pearl_milk_wine",
+    "name": "珍珠奶酒",
+    "qualities": [
+      "淡珍珠酒",
+      "珍珠奶酒",
+      "月华珍珠酒"
+    ],
+    "ingredients": [
+      {
+        "name": "海月珍珠",
+        "count": 1
+      },
+      {
+        "name": "草莓",
+        "count": 2
+      },
+      {
+        "name": "菠萝",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 2
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 5,
+    "alcohol": 10,
+    "difficulty": 5,
+    "effects": [
+      "生命恢复 I（6秒）",
+      "伤害吸收 I（80秒）"
+    ],
+    "description": "乳白的酒液里沉着一颗圆润的珍珠",
+    "sell_price": 410
+  },
+  {
+    "id": "golden_tomato_wine",
+    "name": "金茄珍酿",
+    "qualities": [
+      "青金茄酿",
+      "金茄珍酿",
+      "鎏金番茄酿"
+    ],
+    "ingredients": [
+      {
+        "name": "黄金番茄",
+        "count": 1
+      },
+      {
+        "name": "番茄",
+        "count": 4
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "橡木",
+    "age_years": 6,
+    "alcohol": 14,
+    "difficulty": 5,
+    "effects": [
+      "幸运 I（180秒）",
+      "生命恢复 I（6秒）"
+    ],
+    "description": "金红的酒液泛着贵气的光泽",
+    "sell_price": 305
+  },
+  {
+    "id": "golden_scale_sake",
+    "name": "金鳞清酒",
+    "qualities": [
+      "淡金鳞酒",
+      "金鳞清酒",
+      "流光金鳞酒"
+    ],
+    "ingredients": [
+      {
+        "name": "金鳞",
+        "count": 1
+      },
+      {
+        "name": "玉米",
+        "count": 5
+      },
+      {
+        "name": "红薯",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "橡木",
+    "age_years": 8,
+    "alcohol": 17,
+    "difficulty": 6,
+    "effects": [
+      "力量 I（120秒）",
+      "幸运 I（180秒）",
+      "抗性提升 I（60秒）"
+    ],
+    "description": "清澈的酒液里浮着一枚流转金光的鳞片",
+    "sell_price": 810
+  },
+  {
+    "id": "frost_mint_wine",
+    "name": "霜薄荷酒",
+    "qualities": [
+      "寡淡薄荷酿",
+      "霜薄荷酒",
+      "冰霜薄荷酒"
+    ],
+    "ingredients": [
+      {
+        "name": "霜薄荷",
+        "count": 3
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 3,
+    "alcohol": 6,
+    "difficulty": 3,
+    "effects": [
+      "速度 I（90秒）",
+      "跳跃提升 I（40秒）"
+    ],
+    "description": "冰凉的酒液泛着薄荷清香",
+    "sell_price": null
+  },
+  {
+    "id": "glow_wine",
+    "name": "幽光菌酿",
+    "qualities": [
+      "未明的菌酿",
+      "幽光菌酿",
+      "幽光陈酿"
+    ],
+    "ingredients": [
+      {
+        "name": "幽光孢子",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "云杉木",
+    "age_years": 4,
+    "alcohol": 9,
+    "difficulty": 4,
+    "effects": [
+      "夜视 I（180秒）",
+      "生命恢复 I（5秒）"
+    ],
+    "description": "青绿色的酒液在暗处泛着微光",
+    "sell_price": null
+  },
+  {
+    "id": "highland_barley_wine",
+    "name": "青稞酒",
+    "qualities": [
+      "新酿青稞酒",
+      "青稞酒",
+      "陈年青稞酒"
+    ],
+    "ingredients": [
+      {
+        "name": "青稞",
+        "count": 4
+      },
+      {
+        "name": "酒曲",
+        "count": 2
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 4,
+    "distill_runs": 1,
+    "barrel": "白桦木",
+    "age_years": 5,
+    "alcohol": 12,
+    "difficulty": 3,
+    "effects": [
+      "速度 I（60秒）",
+      "伤害吸收 I（60秒）"
+    ],
+    "description": "高原清冽的谷物酒，入口干净，尾韵带一点甜",
+    "sell_price": null
+  },
+  {
+    "id": "waxberry_wine",
+    "name": "杨梅酒",
+    "qualities": [
+      "新酿杨梅酒",
+      "杨梅酒",
+      "陈年杨梅酒"
+    ],
+    "ingredients": [
+      {
+        "name": "杨梅",
+        "count": 4
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 3,
+    "distill_runs": 0,
+    "barrel": "白桦木",
+    "age_years": 6,
+    "alcohol": 11,
+    "difficulty": 3,
+    "effects": [
+      "生命恢复 I（5秒）",
+      "夜视 I（60秒）"
+    ],
+    "description": "紫红酒液里泡着整颗杨梅，酸酸甜甜最是开胃",
+    "sell_price": null
+  },
+  {
+    "id": "soul_lantern_brew",
+    "name": "魂灯酿",
+    "qualities": [
+      "新酿魂灯酿",
+      "魂灯酿",
+      "陈年魂灯酿"
+    ],
+    "ingredients": [
+      {
+        "name": "魂磷粉",
+        "count": 2
+      },
+      {
+        "name": "魂灯芯",
+        "count": 1
+      },
+      {
+        "name": "玉米糖浆",
+        "count": 1
+      },
+      {
+        "name": "酒曲",
+        "count": 1
+      }
+    ],
+    "cook_minutes": 5,
+    "distill_runs": 2,
+    "barrel": "橡木",
+    "age_years": 4,
+    "alcohol": 15,
+    "difficulty": 5,
+    "effects": [
+      "夜视 I（90秒）",
+      "抗火 I（30秒）"
+    ],
+    "description": "幽蓝的酒液在杯中轻轻晃动，像一盏被风吹动的魂灯",
+    "sell_price": null
+  }
+]

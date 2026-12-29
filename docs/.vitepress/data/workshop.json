@@ -1,0 +1,505 @@
+{
+  "wood_sets": [
+    {
+      "name": "银杏木",
+      "id_prefix": "lian:ginkgo_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic + $$>=1.20.3 config_factory#extra）",
+      "item_count": 15
+    },
+    {
+      "name": "红枫木",
+      "id_prefix": "lian:maple_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic + $$>=1.20.3 config_factory#extra）",
+      "item_count": 15
+    },
+    {
+      "name": "茶树",
+      "id_prefix": "lian:tea_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic + $$>=1.20.3 config_factory#extra）",
+      "item_count": 15
+    },
+    {
+      "name": "雪松木",
+      "id_prefix": "lian:cedar_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic + $$>=1.20.3 config_factory#extra）",
+      "item_count": 15
+    },
+    {
+      "name": "幽光菌木",
+      "id_prefix": "lian:glow_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic）+ blocks/lian_new_woods.yml",
+      "item_count": 15
+    },
+    {
+      "name": "灰烬木",
+      "id_prefix": "lian:ash_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic）+ blocks/lian_new_woods.yml",
+      "item_count": 15
+    },
+    {
+      "name": "星辉木",
+      "id_prefix": "lian:star_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic）+ blocks/lian_new_woods.yml",
+      "item_count": 15
+    },
+    {
+      "name": "虚空木",
+      "id_prefix": "lian:void_",
+      "items": [
+        "原木",
+        "去皮原木",
+        "木头",
+        "去皮木头",
+        "木板",
+        "树苗",
+        "树叶",
+        "活板门",
+        "门",
+        "压力板",
+        "栅栏门",
+        "栅栏",
+        "按钮",
+        "台阶",
+        "楼梯"
+      ],
+      "source": "blocks/trees.yml（config_factory#basic）+ blocks/lian_new_woods.yml",
+      "item_count": 15
+    }
+  ],
+  "equipment": [
+    {
+      "name": "银剑",
+      "id": "lian:silver_sword",
+      "category": "银制装备",
+      "recipe_text": "银锭×2 + 木棍×1",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银镐",
+      "id": "lian:silver_pickaxe",
+      "category": "银制装备",
+      "recipe_text": "银锭×3 + 木棍×2",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银斧",
+      "id": "lian:silver_axe",
+      "category": "银制装备",
+      "recipe_text": "银锭×3 + 木棍×2",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银锹",
+      "id": "lian:silver_shovel",
+      "category": "银制装备",
+      "recipe_text": "银锭×1 + 木棍×2",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银锄",
+      "id": "lian:silver_hoe",
+      "category": "银制装备",
+      "recipe_text": "银锭×2 + 木棍×2",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银头盔",
+      "id": "lian:silver_helmet",
+      "category": "银制装备",
+      "recipe_text": "银锭×5",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银胸甲",
+      "id": "lian:silver_chestplate",
+      "category": "银制装备",
+      "recipe_text": "银锭×8",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银护腿",
+      "id": "lian:silver_leggings",
+      "category": "银制装备",
+      "recipe_text": "银锭×7",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "银靴子",
+      "id": "lian:silver_boots",
+      "category": "银制装备",
+      "recipe_text": "银锭×4",
+      "note": "银制装备 · 强度介于铁与钻石之间"
+    },
+    {
+      "name": "铂金剑",
+      "id": "lian:platinum_sword",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×2 + 木棍×1",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金镐",
+      "id": "lian:platinum_pickaxe",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×3 + 木棍×2",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金斧",
+      "id": "lian:platinum_axe",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×3 + 木棍×2",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金锹",
+      "id": "lian:platinum_shovel",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×1 + 木棍×2",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金锄",
+      "id": "lian:platinum_hoe",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×2 + 木棍×2",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金头盔",
+      "id": "lian:platinum_helmet",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×5",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金胸甲",
+      "id": "lian:platinum_chestplate",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×8",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金护腿",
+      "id": "lian:platinum_leggings",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×7",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "铂金靴子",
+      "id": "lian:platinum_boots",
+      "category": "铂金装备",
+      "recipe_text": "铂金锭×4",
+      "note": "铂金装备 · 强度介于钻石与下界合金之间"
+    },
+    {
+      "name": "炽金剑",
+      "id": "lian:blazing_gold_sword",
+      "category": "炽金装备",
+      "recipe_text": "下界合金剑 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金镐",
+      "id": "lian:blazing_gold_pickaxe",
+      "category": "炽金装备",
+      "recipe_text": "下界合金镐 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金斧",
+      "id": "lian:blazing_gold_axe",
+      "category": "炽金装备",
+      "recipe_text": "下界合金斧 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金锹",
+      "id": "lian:blazing_gold_shovel",
+      "category": "炽金装备",
+      "recipe_text": "下界合金锹 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金锄",
+      "id": "lian:blazing_gold_hoe",
+      "category": "炽金装备",
+      "recipe_text": "下界合金锄 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金头盔",
+      "id": "lian:blazing_gold_helmet",
+      "category": "炽金装备",
+      "recipe_text": "下界合金头盔 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金胸甲",
+      "id": "lian:blazing_gold_chestplate",
+      "category": "炽金装备",
+      "recipe_text": "下界合金胸甲 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金护腿",
+      "id": "lian:blazing_gold_leggings",
+      "category": "炽金装备",
+      "recipe_text": "下界合金护腿 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "炽金靴子",
+      "id": "lian:blazing_gold_boots",
+      "category": "炽金装备",
+      "recipe_text": "下界合金靴子 + 炽金锭 + 炽金升级锻造模板（锻造台）",
+      "note": "炽金装备 · 由下界合金装备 + 炽金锭锻造升级"
+    },
+    {
+      "name": "星辉镐",
+      "id": "lian:star_pickaxe",
+      "category": "星辉工具",
+      "recipe_text": "星辉锭×3 + 木棍×2",
+      "note": "星辉工具 · 星辉锭打造"
+    },
+    {
+      "name": "星辉斧",
+      "id": "lian:star_axe",
+      "category": "星辉工具",
+      "recipe_text": "星辉锭×3 + 木棍×2",
+      "note": "星辉工具 · 星辉锭打造"
+    },
+    {
+      "name": "星辉锹",
+      "id": "lian:star_shovel",
+      "category": "星辉工具",
+      "recipe_text": "星辉锭×1 + 木棍×2",
+      "note": "星辉工具 · 星辉锭打造"
+    },
+    {
+      "name": "星辉锄",
+      "id": "lian:star_hoe",
+      "category": "星辉工具",
+      "recipe_text": "星辉锭×2 + 木棍×2",
+      "note": "星辉工具 · 星辉锭打造"
+    },
+    {
+      "name": "守护者之刃",
+      "id": "lian:guardian_blade",
+      "category": "守护者武器",
+      "recipe_text": "守护者核心×1 + 钻石×1 + 木棍×1",
+      "note": "守护套 · 剑（资源服 BOSS 掉落打造）"
+    },
+    {
+      "name": "守护者战斧",
+      "id": "lian:guardian_axe",
+      "category": "守护者武器",
+      "recipe_text": "守护者核心×3 + 远古遗物×1 + 木棍×1",
+      "note": "守护套 · 斧（资源服 BOSS 掉落打造）"
+    },
+    {
+      "name": "守护者之锤",
+      "id": "lian:guardian_hammer",
+      "category": "守护者武器",
+      "recipe_text": "守护者核心×5 + 远古遗物×1 + 木棍×1",
+      "note": "守护套 · 锤（资源服 BOSS 掉落打造）"
+    }
+  ],
+  "furniture_sets": [
+    {
+      "name": "银杏家具",
+      "count": 3,
+      "sample_items": [
+        "银杏木桌",
+        "银杏木椅",
+        "银杏灯笼"
+      ],
+      "recipes": [
+        {
+          "name": "银杏木桌",
+          "recipe_text": "银杏木板×5 + 木棍×2"
+        },
+        {
+          "name": "银杏木椅",
+          "recipe_text": "银杏木板×5 + 木棍×2"
+        },
+        {
+          "name": "银杏灯笼",
+          "recipe_text": "银杏木板×3 + 火把×2"
+        }
+      ]
+    },
+    {
+      "name": "红枫家具",
+      "count": 3,
+      "sample_items": [
+        "红枫木桌",
+        "红枫木椅",
+        "红枫屏风"
+      ],
+      "recipes": [
+        {
+          "name": "红枫木桌",
+          "recipe_text": "红枫木板×5 + 木棍×2"
+        },
+        {
+          "name": "红枫木椅",
+          "recipe_text": "红枫木板×5 + 木棍×2"
+        },
+        {
+          "name": "红枫屏风",
+          "recipe_text": "红枫木板×8 + 纸×1"
+        }
+      ]
+    },
+    {
+      "name": "酒馆家具",
+      "count": 3,
+      "sample_items": [
+        "长桌",
+        "酒馆吧台",
+        "酒桶凳"
+      ],
+      "recipes": [
+        {
+          "name": "长桌",
+          "recipe_text": "银杏木板×3 + 木棍×4"
+        },
+        {
+          "name": "酒馆吧台",
+          "recipe_text": "红枫木板×3 + 银杏木板×5"
+        },
+        {
+          "name": "酒桶凳",
+          "recipe_text": "银杏木板×4 + 木桶×1"
+        }
+      ]
+    }
+  ],
+  "gacha_furniture_count": 166,
+  "summary": {
+    "wood_items": 120,
+    "equipment": 34,
+    "furniture": 175
+  }
+}

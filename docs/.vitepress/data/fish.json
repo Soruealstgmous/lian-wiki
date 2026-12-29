@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "lian:fish_tuna_fish",
+    "name": "金枪鱼",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 42,
+    "bonus": 0.9,
+    "size_min": 15,
+    "size_max": 50,
+    "description": "海洋里的游泳健将，肉质紧实",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_pike_fish",
+    "name": "狗鱼",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 40,
+    "bonus": 0.8,
+    "size_min": 20,
+    "size_max": 55,
+    "description": "性情凶猛，喜欢追逐猎物",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_gold_fish",
+    "name": "金鱼",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 22,
+    "bonus": 0.5,
+    "size_min": 5,
+    "size_max": 12,
+    "description": "源自中国的观赏鱼，已有一千七百年历史",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_perch_fish",
+    "name": "河鲈",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 20,
+    "bonus": 0.5,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "黄昏和清晨最活跃",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_mullet_fish",
+    "name": "鲻鱼",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 18,
+    "bonus": 0.45,
+    "size_min": 6,
+    "size_max": 16,
+    "description": "温顺的小鱼，常成群游动",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_sardine_fish",
+    "name": "沙丁鱼",
+    "water": "海洋",
+    "rarity": "普通",
+    "base_price": 18,
+    "bonus": 0.4,
+    "size_min": 5,
+    "size_max": 12,
+    "description": "成群结队的小型海鱼",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_carp_fish",
+    "name": "鲤鱼",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 20,
+    "bonus": 0.55,
+    "size_min": 10,
+    "size_max": 35,
+    "description": "池塘与河流中最常见的鱼",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_cat_fish",
+    "name": "鲶鱼",
+    "water": "河流/沼泽",
+    "rarity": "普通",
+    "base_price": 24,
+    "bonus": 0.6,
+    "size_min": 12,
+    "size_max": 40,
+    "description": "长着胡须的夜行性鱼类",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_octopus",
+    "name": "章鱼",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 48,
+    "bonus": 1.0,
+    "size_min": 10,
+    "size_max": 30,
+    "description": "聪明的软体动物，触手灵活",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_sunfish",
+    "name": "翻车鱼",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 130,
+    "bonus": 2.6,
+    "size_min": 30,
+    "size_max": 90,
+    "description": "体型圆润，喜欢晒太阳",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_red_snapper_fish",
+    "name": "红鲷鱼",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 46,
+    "bonus": 1.0,
+    "size_min": 14,
+    "size_max": 42,
+    "description": "通体鲜红，是海钓者的心头好",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_salmon_void_fish",
+    "name": "虚空鲑",
+    "water": "岩浆",
+    "rarity": "稀有",
+    "base_price": 150,
+    "bonus": 3.0,
+    "size_min": 18,
+    "size_max": 48,
+    "description": "栖息在熔岩中的奇异生物",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_woodskip_fish",
+    "name": "木跃鱼",
+    "water": "沼泽",
+    "rarity": "普通",
+    "base_price": 24,
+    "bonus": 0.6,
+    "size_min": 8,
+    "size_max": 22,
+    "description": "藏在沼泽枯木间的鱼",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_sturgeon_fish",
+    "name": "鲟鱼",
+    "water": "洞穴",
+    "rarity": "稀有",
+    "base_price": 120,
+    "bonus": 2.6,
+    "size_min": 25,
+    "size_max": 80,
+    "description": "古老的洄游鱼类，体型巨大",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_blue_jellyfish",
+    "name": "蓝水母",
+    "water": "海洋/暖海",
+    "rarity": "普通",
+    "base_price": 26,
+    "bonus": 0.6,
+    "size_min": 6,
+    "size_max": 18,
+    "description": "半透明的蓝色水母，触手带毒",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_pink_jellyfish",
+    "name": "粉水母",
+    "water": "海洋/暖海",
+    "rarity": "普通",
+    "base_price": 26,
+    "bonus": 0.6,
+    "size_min": 6,
+    "size_max": 18,
+    "description": "温柔的粉色水母，随波逐流",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ginkgo_koi",
+    "name": "银杏锦鲤",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 110,
+    "bonus": 2.4,
+    "size_min": 10,
+    "size_max": 26,
+    "description": "金黄的锦鲤，银杏叶飘落时最常出现",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_maple_trout",
+    "name": "红枫鳟",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 110,
+    "bonus": 2.4,
+    "size_min": 12,
+    "size_max": 30,
+    "description": "鳞片像红枫一样火红的鳟鱼",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_swamp_loach",
+    "name": "泥沼泥鳅",
+    "water": "沼泽",
+    "rarity": "稀有",
+    "base_price": 100,
+    "bonus": 2.2,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "滑溜溜的泥鳅，喜欢钻在沼泽泥里",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_cave_angler",
+    "name": "洞穴鮟鱇",
+    "water": "洞穴",
+    "rarity": "稀有",
+    "base_price": 130,
+    "bonus": 2.8,
+    "size_min": 10,
+    "size_max": 32,
+    "description": "头顶发光诱饵的洞穴猎手",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_glass_starfish",
+    "name": "琉璃海星",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 55,
+    "bonus": 1.1,
+    "size_min": 8,
+    "size_max": 16,
+    "description": "像琉璃一样透亮的海星，暖海特有",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_moon_mackerel",
+    "name": "银月鲭",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 60,
+    "bonus": 1.2,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "月光下泛着银辉的鲭鱼，夜里最好钓",
+    "conditions": [
+      "夜晚"
+    ]
+  },
+  {
+    "id": "lian:fish_rainbow_fish",
+    "name": "彩虹鱼",
+    "water": "特殊",
+    "rarity": "稀有",
+    "base_price": 100,
+    "bonus": 2.0,
+    "size_min": 25,
+    "size_max": 45,
+    "description": "传说中只在雨天现身的幸运鱼",
+    "conditions": [
+      "雨天",
+      "彩虹连击挑战"
+    ]
+  },
+  {
+    "id": "lian:fish_peach_koi",
+    "name": "桃花鲤",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 75,
+    "bonus": 1.6,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "春日桃花盛开时游过河面的锦鲤",
+    "conditions": [
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_ink_mandarin",
+    "name": "墨纹鳜",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 135,
+    "bonus": 2.8,
+    "size_min": 12,
+    "size_max": 30,
+    "description": "身披水墨纹路的夜行鳜鱼，夜里最活跃",
+    "conditions": [
+      "夜晚",
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_clownfish",
+    "name": "珊瑚小丑鱼",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 60,
+    "bonus": 1.2,
+    "size_min": 5,
+    "size_max": 12,
+    "description": "在暖海珊瑚间穿梭的橙色小鱼",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_discus_fish",
+    "name": "七彩神仙鱼",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 85,
+    "bonus": 1.8,
+    "size_min": 8,
+    "size_max": 18,
+    "description": "色彩斑斓的圆盘热带鱼，暖海特有",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_swordfish",
+    "name": "剑旗鱼",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 150,
+    "bonus": 3.2,
+    "size_min": 22,
+    "size_max": 60,
+    "description": "长吻如剑的深海猎手，清晨最常出没",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_black_eel",
+    "name": "黑潮鳗",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 145,
+    "bonus": 3.0,
+    "size_min": 18,
+    "size_max": 48,
+    "description": "藏在黑潮里的细长海鳗，夜里才会靠近",
+    "conditions": [
+      "夜晚",
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_crystal_blindfish",
+    "name": "水晶盲鱼",
+    "water": "洞穴",
+    "rarity": "罕见",
+    "base_price": 85,
+    "bonus": 1.8,
+    "size_min": 6,
+    "size_max": 16,
+    "description": "洞穴深处半透明的水晶鱼，靠水流辨路",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_lava_ray",
+    "name": "熔岩鳐",
+    "water": "岩浆",
+    "rarity": "稀有",
+    "base_price": 180,
+    "bonus": 3.8,
+    "size_min": 15,
+    "size_max": 42,
+    "description": "在熔岩中滑行的鳐鱼，边缘泛着火光",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_lian_arowana",
+    "name": "龙鱼",
+    "water": "河流",
+    "rarity": "传说",
+    "base_price": 520,
+    "bonus": 9.0,
+    "size_min": 30,
+    "size_max": 85,
+    "description": "传说之鱼，雨夜河面一闪而过的金色龙影",
+    "conditions": [
+      "夜晚",
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_river_whitebait",
+    "name": "银白鲦",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 16,
+    "bonus": 0.35,
+    "size_min": 4,
+    "size_max": 10,
+    "description": "成群结队的小白鱼，逆流而上时像一条银线。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_crucian",
+    "name": "鲫鱼",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 20,
+    "bonus": 0.45,
+    "size_min": 8,
+    "size_max": 22,
+    "description": "耐寒耐养的河鱼，几乎每条河都能见到。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_grass_carp",
+    "name": "草鱼",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 24,
+    "bonus": 0.55,
+    "size_min": 15,
+    "size_max": 45,
+    "description": "爱啃水草的大家伙，力气十足。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_bitterling",
+    "name": "鳑鲏",
+    "water": "河流",
+    "rarity": "普通",
+    "base_price": 16,
+    "bonus": 0.35,
+    "size_min": 3,
+    "size_max": 8,
+    "description": "身披彩虹细纹的小鱼，常在浅滩穿梭。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_ayu",
+    "name": "香鱼",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 55,
+    "bonus": 1.1,
+    "size_min": 10,
+    "size_max": 24,
+    "description": "带着清甜瓜香的溪流鱼，对环境很挑剔。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_icefish",
+    "name": "银鱼",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 52,
+    "bonus": 1.0,
+    "size_min": 5,
+    "size_max": 12,
+    "description": "通体半透明的小银鱼，出水便泛着冷光。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_zhisha",
+    "name": "胭脂鱼",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 140,
+    "bonus": 2.8,
+    "size_min": 20,
+    "size_max": 55,
+    "description": "溯流千里、身带胭脂色的珍稀洄游鱼。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_predator",
+    "name": "鳡鱼",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 155,
+    "bonus": 3.0,
+    "size_min": 30,
+    "size_max": 80,
+    "description": "河流里的凶猛猎手，喜欢追逐活物。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_river_rain_trout",
+    "name": "雨燕鳟",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 78,
+    "bonus": 1.5,
+    "size_min": 12,
+    "size_max": 28,
+    "description": "雨天贴着水面疾游的鳟鱼，行动如燕。",
+    "conditions": [
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_river_night_carp",
+    "name": "夜光鲤",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 145,
+    "bonus": 2.7,
+    "size_min": 10,
+    "size_max": 30,
+    "description": "夜里鳞片会泛出幽蓝微光，像游动的星星。",
+    "conditions": [
+      "夜晚"
+    ]
+  },
+  {
+    "id": "lian:fish_ocean_herring",
+    "name": "大西洋鲱",
+    "water": "海洋",
+    "rarity": "普通",
+    "base_price": 20,
+    "bonus": 0.45,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "银蓝色的海鱼，总是大群洄游。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_mackerel",
+    "name": "蓝点鲭",
+    "water": "海洋",
+    "rarity": "普通",
+    "base_price": 22,
+    "bonus": 0.5,
+    "size_min": 10,
+    "size_max": 25,
+    "description": "背部布满蓝色斑点的快速海鱼。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_seabass",
+    "name": "海鲈",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 58,
+    "bonus": 1.15,
+    "size_min": 15,
+    "size_max": 40,
+    "description": "近岸礁石间巡游的鲜美海鲈。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_grouper",
+    "name": "石斑鱼",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 68,
+    "bonus": 1.3,
+    "size_min": 18,
+    "size_max": 50,
+    "description": "藏在礁石缝里的大嘴鱼，肉质紧实。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_bluefin",
+    "name": "蓝鳍金枪鱼",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 175,
+    "bonus": 3.5,
+    "size_min": 40,
+    "size_max": 110,
+    "description": "海洋中的高速巡游者，背鳍划出深蓝弧线。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_marlin",
+    "name": "枪鱼",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 168,
+    "bonus": 3.3,
+    "size_min": 35,
+    "size_max": 90,
+    "description": "长吻如枪，跃出水面时像一道蓝色闪电。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_hammerhead",
+    "name": "双髻鲨",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 190,
+    "bonus": 3.8,
+    "size_min": 50,
+    "size_max": 120,
+    "description": "顶着奇特头鳍的深海猎手，偶尔靠近浅海。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_golden_bream",
+    "name": "紫金鲷",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 160,
+    "bonus": 3.2,
+    "size_min": 15,
+    "size_max": 38,
+    "description": "紫金相间的吉祥海鱼，常被渔民放生。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_night_cod",
+    "name": "夜潮鳕",
+    "water": "海洋",
+    "rarity": "罕见",
+    "base_price": 72,
+    "bonus": 1.4,
+    "size_min": 12,
+    "size_max": 30,
+    "description": "只在夜色中浮上浅层觅食的鳕鱼。",
+    "conditions": [
+      "夜晚"
+    ]
+  },
+  {
+    "id": "lian:fish_ocean_storm_fish",
+    "name": "风雷鱼",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 150,
+    "bonus": 2.9,
+    "size_min": 20,
+    "size_max": 48,
+    "description": "雷雨天气才会出现的奇异海鱼，鳞片嗡嗡作响。",
+    "conditions": [
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_tropical_parrotfish",
+    "name": "鹦嘴鱼",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 66,
+    "bonus": 1.2,
+    "size_min": 10,
+    "size_max": 26,
+    "description": "色彩鲜艳的珊瑚礁居民，嘴喙像小鹦鹉。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_tropical_damselfish",
+    "name": "雀鲷",
+    "water": "海洋/暖海",
+    "rarity": "普通",
+    "base_price": 28,
+    "bonus": 0.65,
+    "size_min": 4,
+    "size_max": 10,
+    "description": "守护珊瑚领地的小巧蓝鱼。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_swamp_crucian",
+    "name": "沼泽鲫",
+    "water": "沼泽",
+    "rarity": "普通",
+    "base_price": 22,
+    "bonus": 0.5,
+    "size_min": 8,
+    "size_max": 20,
+    "description": "在沼泽水草间悠然游动的灰绿色鲫鱼。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_swamp_glow_frogfish",
+    "name": "荧光蛙鱼",
+    "water": "沼泽",
+    "rarity": "稀有",
+    "base_price": 158,
+    "bonus": 3.0,
+    "size_min": 10,
+    "size_max": 25,
+    "description": "身体鼓鼓的沼泽怪鱼，夜里发出荧光。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_cave_whisker_loach",
+    "name": "晶须鳅",
+    "water": "洞穴",
+    "rarity": "罕见",
+    "base_price": 75,
+    "bonus": 1.5,
+    "size_min": 8,
+    "size_max": 18,
+    "description": "嘴边生着透明触须的洞穴小鱼。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_cave_abyss_eel",
+    "name": "深渊电鳗",
+    "water": "洞穴",
+    "rarity": "稀有",
+    "base_price": 175,
+    "bonus": 3.4,
+    "size_min": 25,
+    "size_max": 60,
+    "description": "洞穴暗河里的电鳗，靠近时能听到噼啪声。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_lava_heartfish",
+    "name": "熔心鱼",
+    "water": "岩浆",
+    "rarity": "稀有",
+    "base_price": 170,
+    "bonus": 3.3,
+    "size_min": 10,
+    "size_max": 28,
+    "description": "熔岩深处游动的赤红鱼，心口一点亮光。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_lava_flame_koi",
+    "name": "炽焰锦鲤",
+    "water": "岩浆",
+    "rarity": "稀有",
+    "base_price": 185,
+    "bonus": 3.7,
+    "size_min": 12,
+    "size_max": 30,
+    "description": "在岩浆里也能舒展尾鳍的金红锦鲤。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_ocean_kun",
+    "name": "沧溟鲲",
+    "water": "海洋",
+    "rarity": "传说",
+    "base_price": 480,
+    "bonus": 8.5,
+    "size_min": 60,
+    "size_max": 160,
+    "description": "传说中吞吐潮汐的巨鱼，偶现于风平浪静的海面。",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_willow_sprout",
+    "name": "柳芽鱼",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 55,
+    "bonus": 1.1,
+    "size_min": 8,
+    "size_max": 22,
+    "description": "春风拂过柳梢时，成群游到浅滩啄食柳芽",
+    "conditions": [
+      "春季"
+    ]
+  },
+  {
+    "id": "lian:fish_osmanthus_bass",
+    "name": "金桂鲈",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 62,
+    "bonus": 1.2,
+    "size_min": 10,
+    "size_max": 26,
+    "description": "桂子飘香的秋日里，鳞片也镀上一层金桂色",
+    "conditions": [
+      "秋季"
+    ]
+  },
+  {
+    "id": "lian:fish_frostveil_fish",
+    "name": "霜纹鱼",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 68,
+    "bonus": 1.3,
+    "size_min": 10,
+    "size_max": 24,
+    "description": "冬日河面结霜时贴着冰层游动的银白小鱼",
+    "conditions": [
+      "冬季"
+    ]
+  },
+  {
+    "id": "lian:fish_firefly_squid",
+    "name": "萤火鱿",
+    "water": "河流",
+    "rarity": "罕见",
+    "base_price": 72,
+    "bonus": 1.4,
+    "size_min": 8,
+    "size_max": 18,
+    "description": "夏夜在河面闪着萤火的半透明小鱿",
+    "conditions": [
+      "夏季",
+      "夜晚"
+    ]
+  },
+  {
+    "id": "lian:fish_thunder_eel",
+    "name": "雷纹鳗",
+    "water": "河流",
+    "rarity": "稀有",
+    "base_price": 132,
+    "bonus": 2.6,
+    "size_min": 20,
+    "size_max": 48,
+    "description": "只在雷雨交加时现身，周身游走着电光般的纹路",
+    "conditions": [
+      "雷雨"
+    ]
+  },
+  {
+    "id": "lian:fish_ice_crystal_cod",
+    "name": "冰晶鳕",
+    "water": "寒冷海洋",
+    "rarity": "普通",
+    "base_price": 28,
+    "bonus": 0.6,
+    "size_min": 8,
+    "size_max": 22,
+    "description": "浮冰下慢慢游动的冷水鳕鱼，体内凝着细小冰晶",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_aurora_salmon",
+    "name": "极光鲑",
+    "water": "寒冷海洋",
+    "rarity": "罕见",
+    "base_price": 66,
+    "bonus": 1.25,
+    "size_min": 14,
+    "size_max": 38,
+    "description": "寒冷海域里洄游的鲑鱼，鳞片像极光一样流转",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_amber_seahorse",
+    "name": "琥珀海马",
+    "water": "海洋/暖海",
+    "rarity": "罕见",
+    "base_price": 88,
+    "bonus": 1.7,
+    "size_min": 4,
+    "size_max": 10,
+    "description": "暖海海草间慢吞吞的海马，通体琥珀色",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_moon_halo_jelly",
+    "name": "月轮水母",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 152,
+    "bonus": 3.0,
+    "size_min": 10,
+    "size_max": 26,
+    "description": "满月之夜浮上海面的水母，伞盖像一轮月晕",
+    "conditions": [
+      "夜晚",
+      "满月"
+    ]
+  },
+  {
+    "id": "lian:fish_thunder_ray",
+    "name": "雷纹鳐",
+    "water": "海洋",
+    "rarity": "稀有",
+    "base_price": 165,
+    "bonus": 3.4,
+    "size_min": 25,
+    "size_max": 60,
+    "description": "雷暴中掠出海面的巨鳐，翼尖噼啪作响",
+    "conditions": [
+      "雷雨"
+    ]
+  },
+  {
+    "id": "lian:fish_mire_lantern_fish",
+    "name": "泥沼灯鱼",
+    "water": "沼泽",
+    "rarity": "罕见",
+    "base_price": 58,
+    "bonus": 1.1,
+    "size_min": 6,
+    "size_max": 16,
+    "description": "夜里提着小灯笼在泥沼里游荡的灯鱼",
+    "conditions": [
+      "夜晚"
+    ]
+  },
+  {
+    "id": "lian:fish_reed_marsh_eel",
+    "name": "芦荡青鳗",
+    "water": "沼泽",
+    "rarity": "稀有",
+    "base_price": 112,
+    "bonus": 2.3,
+    "size_min": 18,
+    "size_max": 44,
+    "description": "雨天躲在芦苇丛里的青鳗，滑不留手",
+    "conditions": [
+      "雨天"
+    ]
+  },
+  {
+    "id": "lian:fish_deep_glow_shrimp",
+    "name": "深渊荧光虾",
+    "water": "洞穴",
+    "rarity": "罕见",
+    "base_price": 78,
+    "bonus": 1.5,
+    "size_min": 3,
+    "size_max": 8,
+    "description": "深洞暗河里通体发光的虾，是洞穴鱼类的灯塔",
+    "conditions": [
+      "深层洞穴"
+    ]
+  },
+  {
+    "id": "lian:fish_abyss_blind_eel",
+    "name": "深渊盲鳗",
+    "water": "洞穴",
+    "rarity": "稀有",
+    "base_price": 142,
+    "bonus": 2.9,
+    "size_min": 15,
+    "size_max": 40,
+    "description": "没有眼睛的深渊鳗鱼，靠侧线感知水流",
+    "conditions": [
+      "深层洞穴"
+    ]
+  },
+  {
+    "id": "lian:fish_ember_karp",
+    "name": "余烬锦鲤",
+    "water": "岩浆",
+    "rarity": "罕见",
+    "base_price": 92,
+    "bonus": 1.8,
+    "size_min": 10,
+    "size_max": 26,
+    "description": "在熔岩里翻滚的锦鲤，鳞片像烧红的炭火",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_crimson_scale_fish",
+    "name": "绯红熔鳞鱼",
+    "water": "下界",
+    "rarity": "罕见",
+    "base_price": 86,
+    "bonus": 1.7,
+    "size_min": 10,
+    "size_max": 30,
+    "description": "游弋在绯红森林熔岩湖中的赤红鱼",
+    "conditions": [
+      "绯红森林"
+    ]
+  },
+  {
+    "id": "lian:fish_warped_glowfish",
+    "name": "诡异幽光鱼",
+    "water": "下界",
+    "rarity": "稀有",
+    "base_price": 168,
+    "bonus": 3.5,
+    "size_min": 12,
+    "size_max": 36,
+    "description": "诡异森林熔岩中幽幽发亮的青色鱼，像一盏灯",
+    "conditions": [
+      "诡异森林"
+    ]
+  },
+  {
+    "id": "lian:fish_soul_sand_ray",
+    "name": "魂沙鳐",
+    "water": "下界",
+    "rarity": "稀有",
+    "base_price": 176,
+    "bonus": 3.6,
+    "size_min": 18,
+    "size_max": 50,
+    "description": "贴着灵魂沙谷熔岩面滑行的灰白鳐鱼",
+    "conditions": [
+      "灵魂沙峡谷"
+    ]
+  },
+  {
+    "id": "lian:fish_basalt_armor_fish",
+    "name": "玄武岩甲鱼",
+    "water": "下界",
+    "rarity": "稀有",
+    "base_price": 158,
+    "bonus": 3.3,
+    "size_min": 16,
+    "size_max": 44,
+    "description": "披着玄武岩甲片的硬鳞鱼，在玄武岩三角洲游弋",
+    "conditions": [
+      "玄武岩三角洲"
+    ]
+  },
+  {
+    "id": "lian:fish_inferno_dragon_carp",
+    "name": "炽焰龙鲤",
+    "water": "下界",
+    "rarity": "传说",
+    "base_price": 620,
+    "bonus": 9.5,
+    "size_min": 35,
+    "size_max": 90,
+    "description": "下界熔岩深处的传说，游过之处熔岩沸腾成金色",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_chorus_fin_fish",
+    "name": "紫颂鳍鱼",
+    "water": "末地",
+    "rarity": "罕见",
+    "base_price": 96,
+    "bonus": 1.9,
+    "size_min": 10,
+    "size_max": 28,
+    "description": "在末地水池里啃食紫颂果残渣的小鱼，鳍如紫瓣",
+    "conditions": []
+  },
+  {
+    "id": "lian:fish_starlight_koi",
+    "name": "星穹锦鲤",
+    "water": "末地",
+    "rarity": "稀有",
+    "base_price": 186,
+    "bonus": 3.7,
+    "size_min": 16,
+    "size_max": 40,
+    "description": "末地外岛夜色中游动的锦鲤，身上映着星光",
+    "conditions": [
+      "夜晚",
+      "末地外岛"
+    ]
+  },
+  {
+    "id": "lian:fish_void_manta",
+    "name": "终末虚空鳐",
+    "water": "末地",
+    "rarity": "稀有",
+    "base_price": 172,
+    "bonus": 3.4,
+    "size_min": 25,
+    "size_max": 70,
+    "description": "在末地外岛水域滑翔的黑色鳐鱼，边缘泛着紫光",
+    "conditions": [
+      "末地外岛"
+    ]
+  },
+  {
+    "id": "lian:fish_end_seraph_koi",
+    "name": "终末星鲲",
+    "water": "末地",
+    "rarity": "传说",
+    "base_price": 590,
+    "bonus": 9.2,
+    "size_min": 40,
+    "size_max": 95,
+    "description": "传说中游弋在末地夜空倒影里的星鲲",
+    "conditions": []
+  }
+]
