@@ -2,7 +2,7 @@
 
 璃岸（Minecraft 26.3）服务器生活玩法指南站点，基于 [VitePress](https://vitepress.dev/) 构建，托管于 GitHub Pages。
 
-站点地址：<https://soruealstgmous.github.io/lian-wiki/>
+站点地址：<https://lian.lizicloud.top/>
 
 ## 内容结构
 
@@ -19,7 +19,7 @@
 
 ```bash
 pnpm install
-pnpm docs:dev      # http://127.0.0.1:5173/lian-wiki/
+pnpm docs:dev      # http://127.0.0.1:5173/
 pnpm docs:build    # 产物输出到 docs/.vitepress/dist
 pnpm docs:preview  # 本地预览构建产物
 ```
@@ -27,4 +27,4 @@ pnpm docs:preview  # 本地预览构建产物
 ## 部署
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages（见 `.github/workflows/deploy.yml`）。
-VitePress 的 `base` 设为 `/lian-wiki/`，与仓库名保持一致。
+VitePress 的 `base` 设为 `/`，通过 `docs/public/CNAME` 绑定自定义域名 `lian.lizicloud.top`。

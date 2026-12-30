@@ -198,7 +198,7 @@ description: 璃岸垂钓玩法：鱼竿与鱼饵、垂钓小游戏、鱼市售�
 ## 鱼获还能做什么
 
 <div class="feature-grid tone-fishing">
-  <a class="feature-card" href="/lian-wiki/guide/cooking/">
+  <a class="feature-card" href="/guide/cooking/">
     <div class="feature-card__head"><span class="dot"></span>下锅做菜</div>
     <p>红烧鱼、鱼香肉丝、清蒸鱼、酸菜鱼、鱼丸等菜品都需要鱼，森罗物语的菜谱会把你的渔获变成一桌好菜。</p>
   </a>

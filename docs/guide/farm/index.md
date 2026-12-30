@@ -114,15 +114,15 @@ description: 璃岸农田玩法：四步种田、四季轮作、农具设施、�
 ## 作物能做什么
 
 <div class="feature-grid tone-farm">
-  <a class="feature-card" href="/lian-wiki/guide/cooking/">
+  <a class="feature-card" href="/guide/cooking/">
     <div class="feature-card__head"><span class="dot"></span>下锅做菜</div>
     <p>森罗物语厨房共有 166 道菜品，自家种的蔬菜和钓到的鱼都能直接下锅。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/brewing/">
+  <a class="feature-card" href="/guide/brewing/">
     <div class="feature-card__head"><span class="dot"></span>入桶酿酒</div>
     <p>玉米、红薯、菠萝、火龙果、辣椒等作物都是特酿原料，配合酒曲与糖浆即可开酿。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/farm/crops/">
+  <a class="feature-card" href="/guide/farm/crops/">
     <div class="feature-card__head"><span class="dot"></span>出售与收集</div>
     <p>收成可输入 <code>/sell</code> 一键出售，可交每日任务或在玩家商店定价出售；收集进度见 <code>/lianjournal</code> 风物志。</p>
   </a>
@@ -153,11 +153,11 @@ description: 璃岸农田玩法：四步种田、四季轮作、农具设施、�
 ## 继续探索
 
 <div class="feature-grid tone-farm">
-  <a class="feature-card" href="/lian-wiki/guide/farm/crops/">
+  <a class="feature-card" href="/guide/farm/crops/">
     <div class="feature-card__head"><span class="dot"></span>作物图鉴</div>
     <p>46 种作物的类别、适宜季节、种子与收购价一览，支持搜索与筛选。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/workshop/">
+  <a class="feature-card" href="/guide/workshop/">
     <div class="feature-card__head"><span class="dot"></span>去工坊</div>
     <p>用作物与矿物制作工具、建材与家具，把收成变成家园。</p>
   </a>

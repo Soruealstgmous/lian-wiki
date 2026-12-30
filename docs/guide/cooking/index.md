@@ -108,11 +108,11 @@ description: 璃岸厨房玩法：烹饪流程、厨具一览、食材来源、1
 <div class="feature-grid tone-cooking">
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>种田</div>
-    <p>番茄、卷心菜、玉米、黄瓜、辣椒、生菜、茄子、洋葱、菠萝、火龙果等，详见 <a href="/lian-wiki/guide/farm/crops/">作物图鉴</a>。</p>
+    <p>番茄、卷心菜、玉米、黄瓜、辣椒、生菜、茄子、洋葱、菠萝、火龙果等，详见 <a href="/guide/farm/crops/">作物图鉴</a>。</p>
   </div>
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>垂钓</div>
-    <p>各种河鱼、海鱼、沼泽鱼与稀有鱼种，既能卖钱也能入菜，详见 <a href="/lian-wiki/guide/fishing/fish/">鱼种图鉴</a>。</p>
+    <p>各种河鱼、海鱼、沼泽鱼与稀有鱼种，既能卖钱也能入菜，详见 <a href="/guide/fishing/fish/">鱼种图鉴</a>。</p>
   </div>
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>原版食材</div>
@@ -156,11 +156,11 @@ description: 璃岸厨房玩法：烹饪流程、厨具一览、食材来源、1
 ## 继续探索
 
 <div class="feature-grid tone-cooking">
-  <a class="feature-card" href="/lian-wiki/guide/cooking/dishes/">
+  <a class="feature-card" href="/guide/cooking/dishes/">
     <div class="feature-card__head"><span class="dot"></span>菜品图鉴</div>
     <p>166 道菜品的厨具、原料、饱食度与收购价一览，支持搜索与按厨具筛选。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/brewing/">
+  <a class="feature-card" href="/guide/brewing/">
     <div class="feature-card__head"><span class="dot"></span>配一杯酒</div>
     <p>吃饱喝足，再去酿酒指南看看怎么把作物酿成特酿。</p>
   </a>

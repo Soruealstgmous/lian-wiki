@@ -153,11 +153,11 @@ description: 璃岸工坊玩法：八种木系建材、银铂金炽金装备、�
 ## 继续探索
 
 <div class="feature-grid tone-workshop">
-  <a class="feature-card" href="/lian-wiki/guide/farm/">
+  <a class="feature-card" href="/guide/farm/">
     <div class="feature-card__head"><span class="dot"></span>农田指南</div>
     <p>种出做菜、酿酒与任务需要的各类作物。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/brewing/">
+  <a class="feature-card" href="/guide/brewing/">
     <div class="feature-card__head"><span class="dot"></span>酿酒指南</div>
     <p>把酒桶与摆件备齐之后，去酿一坛好酒摆在酒馆里。</p>
   </a>

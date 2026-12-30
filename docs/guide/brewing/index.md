@@ -52,7 +52,7 @@ description: 璃岸酿酒玩法：煮沸、装瓶、蒸馏、陈酿四步，木�
 - 原料用量、煮沸时间、蒸馏次数越精准，品质越高。
 - 陈酿所用的木桶材质与配方匹配，也会提升品质。
 - 品质越好，<code>/sell</code> 收购价越高（约 0.75× / 1.0× / 1.35×）。
-- 高品质的酒效果更好；品质差的酒可能带有负面效果。多款特酿的具体效果可在 <a href="/lian-wiki/guide/brewing/brews/">酒谱图鉴</a> 查看。
+- 高品质的酒效果更好；品质差的酒可能带有负面效果。多款特酿的具体效果可在 <a href="/guide/brewing/brews/">酒谱图鉴</a> 查看。
 
 ## 醉酒与解酒
 
@@ -80,7 +80,7 @@ description: 璃岸酿酒玩法：煮沸、装瓶、蒸馏、陈酿四步，木�
 <div class="feature-grid cols-3 tone-brewing">
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>种田作物</div>
-    <p>玉米、红薯、菠萝、火龙果、辣椒、草莓、葡萄等都在自己的田里，详见 <a href="/lian-wiki/guide/farm/crops/">作物图鉴</a>。</p>
+    <p>玉米、红薯、菠萝、火龙果、辣椒、草莓、葡萄等都在自己的田里，详见 <a href="/guide/farm/crops/">作物图鉴</a>。</p>
   </div>
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>加工原料</div>
@@ -100,7 +100,7 @@ description: 璃岸酿酒玩法：煮沸、装瓶、蒸馏、陈酿四步，木�
   </div>
   <div class="feature-card">
     <div class="feature-card__head"><span class="dot"></span>完整图鉴</div>
-    <p>全部特酿的配方、木桶要求、效果与口感见 <a href="/lian-wiki/guide/brewing/brews/">酒谱图鉴</a>，游戏内可输入 <code>/brewbook</code> 查看。</p>
+    <p>全部特酿的配方、木桶要求、效果与口感见 <a href="/guide/brewing/brews/">酒谱图鉴</a>，游戏内可输入 <code>/brewbook</code> 查看。</p>
   </div>
 </div>
 
@@ -115,11 +115,11 @@ description: 璃岸酿酒玩法：煮沸、装瓶、蒸馏、陈酿四步，木�
 ## 继续探索
 
 <div class="feature-grid tone-brewing">
-  <a class="feature-card" href="/lian-wiki/guide/brewing/brews/">
+  <a class="feature-card" href="/guide/brewing/brews/">
     <div class="feature-card__head"><span class="dot"></span>酒谱图鉴</div>
     <p>41 款特酿的原料、煮沸时间、蒸馏次数、木桶陈酿、酒精度与效果一览。</p>
   </a>
-  <a class="feature-card" href="/lian-wiki/guide/cooking/">
+  <a class="feature-card" href="/guide/cooking/">
     <div class="feature-card__head"><span class="dot"></span>下酒菜</div>
     <p>好酒配好菜，去厨房指南找几道下酒菜。</p>
   </a>

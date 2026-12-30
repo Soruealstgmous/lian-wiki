@@ -42,9 +42,9 @@ export default defineConfig({
   title: '璃岸 Wiki',
   titleTemplate: false,
   description: '璃岸服务器玩法指南：农田、垂钓、厨房、酿酒与工坊',
-  base: '/lian-wiki/',
+  base: '/',
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/lian-wiki/logo.svg' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#a84636' }],
   ],
   lastUpdated: true,
